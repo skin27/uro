@@ -96,13 +96,13 @@ def main():
     wanted = [w.strip() for w in lines if w.strip() and not w.startswith("#")]
 
     tables = table_words()
-    in_tables = [w for w in wanted if w.lower() in tables]
-    by_grammar = [w for w in wanted if w.lower() not in tables
-                  and (w.lower() in GRAMMAR or adverb_base(w.lower(), tables))]
     skipped = [w for w in wanted if w.lower() in SKIPPED]
+    included = [w for w in wanted if w.lower() not in SKIPPED]
+    in_tables = [w for w in included if w.lower() in tables]
+    by_grammar = [w for w in included if w.lower() not in tables
+                  and (w.lower() in GRAMMAR or adverb_base(w.lower(), tables))]
     covered = len(in_tables) + len(by_grammar)
-    missing = [w for w in wanted if w.lower() not in tables and w not in by_grammar
-               and w.lower() not in SKIPPED]
+    missing = [w for w in included if w.lower() not in tables and w not in by_grammar]
 
     print(f"Covered: {covered} / {len(wanted)} ({100 * covered / len(wanted):.1f}%)")
     print(f"  in vocabulary tables: {len(in_tables)}")
