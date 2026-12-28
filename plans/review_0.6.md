@@ -405,3 +405,103 @@ A word-by-word review of the new words of round 0.6, made with [uro-word-generat
 | 41 | pack | pak | kept |
 | 41 | cancel | anuler | kept |
 | 41 | explore | eksplorer | kept |
+| 42 | hi | hej | changed (was hei) |
+| 42 | bye | chiao | changed (was chau) |
+| 42 | good evening | bon vecher | kept |
+| 42 | nice to meet you | multi plezant | kept |
+| 42 | see you later | til plus tard | kept |
+| 42 | see you tomorrow | til morgen | kept |
+| 42 | see you soon | til in kort | kept |
+| 42 | you're welcome | pro nulting | kept |
+| 42 | congratulations | gratulazion | kept |
+| 42 | cheers (drinking) | a saniti | kept |
+| 43 | good luck | bon fortuna | kept |
+| 43 | have a good trip | bon travel | kept |
+| 43 | happy birthday | feli aniversar | kept |
+| 43 | no problem | nul problem | kept |
+| 43 | okay | okej | changed (was okei) |
+| 43 | of course | naturli | kept |
+| 43 | unfortunately | helas | kept |
+| 43 | by the way | apropo | kept |
+| 43 | well done | bravo | kept |
+| 43 | what a pity | ke skoda | kept |
+| 44 | first name | prim nom | kept |
+| 44 | surname | famili nom | kept |
+| 44 | nickname | bi nom | kept |
+| 44 | email | email | kept |
+| 44 | birth | rodjenie | kept |
+| 44 | gender | gender | kept |
+| 44 | nationality | nazionaliti | kept |
+| 44 | profession | profezion | kept |
+| 44 | hobby | hobi | kept |
+| 44 | hometown | dom ziti | kept |
+| 45 | sir / Mr | sinior | kept |
+| 45 | madam / Mrs | siniora | kept |
+| 45 | boyfriend | chiko ami | kept |
+| 45 | girlfriend | chika ami | kept |
+| 45 | colleague | kolega | kept |
+| 45 | boss | shef | kept |
+| 45 | acquaintance | bekant | kept |
+| 45 | roommate | rom partner | kept |
+| 45 | teenager | adolesent | changed (was tinedjer) |
+| 45 | pensioner | penzionist | kept |
+| 46 | married | maritado | kept |
+| 46 | divorced | divorzado | kept |
+| 46 | engaged (to marry) | fianzado | kept |
+| 46 | widower | widow man | kept |
+| 46 | sibling | brat o sister | kept |
+| 46 | grandchild | graninio | kept |
+| 46 | mother-in-law | bel mama | kept |
+| 46 | father-in-law | bel papa | kept |
+| 46 | brother-in-law | bel brat | kept |
+| 46 | sister-in-law | bel sister | kept |
+| 47 | friendly | amikal | kept |
+| 47 | sociable | soziabel | kept |
+| 47 | talkative | parliv | kept |
+| 47 | cheerful | vesel | kept |
+| 47 | optimistic | optimistik | kept |
+| 47 | ambitious | ambizios | kept |
+| 47 | creative | kreativ | kept |
+| 47 | patient (adjective) | terpeliv | kept |
+| 47 | sensitive | sensibel | kept |
+| 47 | sincere | sinzer | kept |
+| 48 | busy | okupado | kept |
+| 48 | hungry | hungri | kept |
+| 48 | thirsty | dursti | kept |
+| 48 | excited | eksitado | kept |
+| 48 | surprised | surprizado | kept |
+| 48 | confused | konfuz | kept |
+| 48 | interested | interesado | kept |
+| 48 | favorite | favorit | kept |
+| 48 | familiar | familiar | kept |
+| 48 | slim | slank | kept |
+| 49 | conversation | konversazion | kept |
+| 49 | introduction (of people) | prezentazion | kept |
+| 49 | joke | vits | changed (was viz) |
+| 49 | compliment | kompliment | kept |
+| 49 | accent | akzent | kept |
+| 49 | dialect | dialekt | kept |
+| 49 | pronunciation | pronunzia | kept |
+| 49 | sentence (words) | fraz | kept |
+| 49 | native language | mama lingua | kept |
+| 49 | date (calendar) | datum | kept |
+| 50 | introduce | prezenter | kept |
+| 50 | chat | chat | kept |
+| 50 | repeat | repeter | kept |
+| 50 | pronounce | pronunzer | kept |
+| 50 | spell | letrer | kept |
+| 50 | congratulate | gratuler | kept |
+| 50 | interrupt | interomper | kept |
+| 50 | prefer | preferer | kept |
+| 50 | flirt | flirt | kept |
+| 50 | nod | kiver | kept |
+| 51 | appointment | apuntament | kept |
+| 51 | date (romantic) | randevu | kept |
+| 51 | friendship | amiti | kept |
+| 51 | contact | kontakt | kept |
+| 51 | free time | fri temp | kept |
+| 51 | humor | humor | kept |
+| 51 | respect | respekt | kept |
+| 51 | trust | konfidenz | kept |
+| 51 | childhood | infanzia | kept |
+| 51 | origin | origin | kept |

@@ -12,16 +12,17 @@ While Uro is below `1.0`, any minor version may still contain breaking changes.
 
 ## Unreleased: 0.6
 
-Goal: grow the vocabulary by theme, with words that most Europeans recognize. It went from 1543 to 1923 different forms.
+Goal: grow the vocabulary by theme, with words that most Europeans recognize. It went from 1543 to 1996 different forms.
 
 ### New words
 
-401 new rows made with [uro-word-generator](https://github.com/skin27/uro-word-generator) and reviewed one by one in [`plans/review_0.6.md`](../plans/review_0.6.md): 348 proposed forms kept, 53 changed.
+501 new rows made with [uro-word-generator](https://github.com/skin27/uro-word-generator) and reviewed one by one in [`plans/review_0.6.md`](../plans/review_0.6.md): 443 proposed forms kept, 58 changed.
 
 - 100 everyday words: `kapusta` (cabbage), `komar` (mosquito), `biziklet` (bicycle), `pasword`, `biblioteka` (library), and more.
 - 100 international words: `internet`, `mikrofon`, `demokrazi`, `matematik`, `organizer` (organize), and more.
 - 101 words for food and drinks: `salmon`, `malina` (raspberry), `pasta`, `led krem` (ice cream), `mineral water`, and more.
 - 100 words for travel: `flug` (flight), `visa`, `gast dom` (guesthouse), `kamion` (truck), `vid karta` (postcard), and more.
+- 100 words and short phrases for conversation: `hej` (hi), `multi plezant` (nice to meet you), `famili nom` (surname), `kolega` (colleague), `prezenter` (introduce), and more.
 
 ### Spelling
 
