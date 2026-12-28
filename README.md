@@ -40,7 +40,7 @@ See **[`grammar/grammar.md`](grammar/grammar.md)** for the full grammar specific
 - **Questions (2 variants)**: yes/no questions use `SVO?` by default (`Ju parler Uro?`), or inversion (`Parler ju Uro?`). After a question word the default is inversion (`Wo ar de stazion?`), unless the question word is the object (`Ki ju vider?`). Question words `ki`, `ke`, `wo`, `kando`, `komo`, `kuanto`, `kual`, `pro ke`.
 - **Word Formation**: international affixes (`-ist`, `-zion`, `-iti`, `-ik`, `non-`, `re-`, …) and a conversion table for international words, see [`grammar/word_formation.md`](grammar/word_formation.md).
 
-The language is versioned; see [`grammar/changelog.md`](grammar/changelog.md) and the plan for the next version in [`plans/v0.5.md`](plans/v0.5.md). `python tools/coverage.py` reports how many of the 1000 most common English words have a Uro word; `python tools/coverage.py tools/swadesh207.txt` does the same for the Swadesh list. `python tools/lint.py` checks the words against the spelling rules. Sample texts with English translations are in [`texts/`](texts/): [*The North Wind and the Sun*](texts/north_wind_and_sun.md), [*The King and the Beggar*](texts/king_and_beggar.md), [*A Day at Grandfather's*](texts/day_at_grandfathers.md) and [*Bean Soup*](texts/bean_soup.md).
+The language is versioned; see [`grammar/changelog.md`](grammar/changelog.md) and the plan for the next version in [`plans/v0.5.md`](plans/v0.5.md). Sample texts with English translations are in [`texts/`](texts/): [*The North Wind and the Sun*](texts/north_wind_and_sun.md), [*The King and the Beggar*](texts/king_and_beggar.md), [*A Day at Grandfather's*](texts/day_at_grandfathers.md) and [*Bean Soup*](texts/bean_soup.md).
 
 ## Learn Uro
 
@@ -50,9 +50,11 @@ The starter kit is in [`learn/`](learn/):
 - [`learn/words.md`](learn/words.md): the 1000 most common words, most frequent first
 - [`learn/texts.md`](learn/texts.md): five graded texts, side by side with English, Dutch, Portuguese and Polish
 
-`python tools/kit.py` rebuilds the word list and checks that the kit and the sample texts only use words from the tables.
-
 Uro is a work in progress. The grammar and core words aren't stable before 1.0, so the kit can change with them.
+
+## Tools
+
+This repository contains only the language. New words are made with [uro-word-generator](https://github.com/skin27/uro-word-generator), which reads the rules and tables here, proposes words for review and adds the accepted ones. It also checks the spelling of all words, measures how many common English words Uro covers, and rebuilds [`learn/words.md`](learn/words.md).
 
 ## Vocabulary
 
