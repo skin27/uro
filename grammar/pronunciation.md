@@ -81,7 +81,7 @@ New words, especially international ones, are adapted with these rules (see also
 | `ph` | `f` | telephone → `telefon` |
 | `ou` | `u` | tourist → `turist`, shoulder → `shulder`, source → `surza` |
 | `-le` at the end | `-el` | example → `eksampel`, uncle → `unkel`, apple → `apel` |
-| double letter | single, unless two word parts meet | process → `prozes`, ball → `bal`; but `real` + `-li` → `realli`, `okt` + `ten` → `oktten`. `zoo` stays, because its two vowels are two syllables (*zo-o*) |
+| double letter | single, unless two word parts meet | process → `prozes`, ball → `bal`; but `real` + `-li` → `realli`, `okt` + `ten` → `oktten`. `zoo` stays, because its two vowels are two syllables (*zo-o*), and `pizza` keeps its worldwide spelling |
 
 ### Words from English
 
