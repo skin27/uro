@@ -34,6 +34,10 @@ Goals: fill the gaps in the language specification, make the existing words foll
 - An *s* pronounced /z/ stays `s` in new words (`museum`, `president`). Older words with `z`, such as `muzik`, don't change.
 - Capital letters are only for the start of a sentence and for names. Days, months and nationalities have a small letter.
 
+### Vocabulary
+
+- 150 more English words lead to a Uro word that existed already, such as *purchase* (`kuper`), *journey* (`travel`) and *soil* (`tera`). Uro now covers 1444 of the 2000 words in the New General Service List.
+
 ---
 
 ## 0.6.0 (2026-12-28)
