@@ -14,6 +14,10 @@ While Uro is below `1.0`, any minor version may still contain breaking changes.
 
 Goals: cover the Swadesh 207-word list, make the rules and the words agree, and grow the vocabulary to at least 1500 words (see [`plans/v0.5.md`](../plans/v0.5.md)). `python tools/coverage.py tools/swadesh207.txt` went from 66.3% to 100%.
 
+### Repository
+
+- The tools moved to their own repository, [uro-word-generator](https://github.com/skin27/uro-word-generator): `tools/coverage.py`, `tools/lint.py`, `tools/kit.py` and the word lists. Mentions of `tools/` below and in `plans/` refer to the old place. `python -m uro_words` in that repository replaces them.
+
 ### New words
 
 - 100 new rows chosen from *A Conlanger's Thesaurus* (Annis 2014), reviewed in [`plans/review_0.5.md`](../plans/review_0.5.md): `kaval` (horse), `klima` (weather), `kniv` (knife), `brekfast`, `kral` (king), and more.

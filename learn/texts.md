@@ -1,6 +1,6 @@
 # Five texts in Uro
 
-The texts get slowly harder. Each sentence has English, Dutch, Portuguese and Polish beside it. The Uro uses the default forms from the [one-page grammar](grammar.md), and `python tools/kit.py` checks that every word is in the vocabulary tables. The translations give the meaning, so they aren't always word for word.
+The texts get slowly harder. Each sentence has English, Dutch, Portuguese and Polish beside it. The Uro uses the default forms from the [one-page grammar](grammar.md), and [uro-word-generator](https://github.com/skin27/uro-word-generator) checks that every word is in the vocabulary tables. The translations give the meaning, so they aren't always word for word.
 
 ## 1. Anna (present tense)
 
