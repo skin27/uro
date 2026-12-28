@@ -323,6 +323,7 @@ Prepositions are **invariant** and always precede their noun phrase ([`prepositi
 | `trots` | despite | `trots de regen` (German *trotz*, Swedish *trots*) |
 | `segun` | according to | `segun de doktor` |
 | `inklusiv` | including | `ten euros, inklusiv de te` |
+| `eksept` | except | `al den eksept sunden` (Spanish *excepto*, French *excepté*) |
 | `in plaza fon` | instead of | `te in plaza fon kafe` |
 
 - **Possession** is expressed with `fon`: `de nom fon de chiko` ("the boy's name"). There is no `'s` ending.
@@ -351,6 +352,7 @@ Prepositions are **invariant** and always precede their noun phrase ([`prepositi
 | `jak` | as, like | `On parler jak un enginir.` |
 | `mem if` | although, even if | `We go, mem if to ar kold.` |
 | `durant ke` | while | `Je lezer durant ke ju work.` |
+| `min ke` | unless | `We go, min ke ju ar malad.` (French *à moins que*, Spanish *a menos que*) |
 | `od kando` | since (time) | `Od kando je ar hir, …` |
 | `if` | whether | `Je not kener if on kom.` |
 | `o … o` | either … or | `o kafe o te` |
@@ -428,7 +430,7 @@ Short function words are reserved. A new content word must not take any of these
 | Degree | `plus`, `min`, `minst`, `multi`, `so`, `zu`, `genug`, `skoro`, `mem`, `ever` |
 | Verbs & auxiliaries | `ar`, `haf`, `wil`, `go`, `kan`, `mus`, `dever`, `treb`, `wud`, `las` |
 | Negation & answers | `not`, `no`, `ja` |
-| Prepositions | `in`, `fon`, `od`, `a`, `op`, `mit`, `bez`, `pro`, `pre`, `post`, `inter`, `kontra`, `per`, `under`, `over`, `til`, `bi`, `rund`, `eks`, `za`, `durant`, `trans`, `langs`, `vers`, `trots`, `segun`, `inklusiv` |
+| Prepositions | `in`, `fon`, `od`, `a`, `op`, `mit`, `bez`, `pro`, `pre`, `post`, `inter`, `kontra`, `per`, `under`, `over`, `til`, `bi`, `rund`, `eks`, `za`, `durant`, `trans`, `langs`, `vers`, `trots`, `segun`, `inklusiv`, `eksept` |
 | Direction adverbs | `ab` (and `op`, above) |
 | Conjunctions | `i`, `o`, `ale`, `if`, `dat`, `ke`, `niz`, `kando`, `jak` |
 | Question words | `ki`, `wo`, `komo`, `kuanto`, `kual` |
@@ -467,7 +469,7 @@ PP             ::= Prep NP
 Prep           ::= "in" | "fon" | "od" | "a" | "op" | "mit" | "bez" | "pro" | "pre" | "post"
                  | "inter" | "kontra" | "per" | "under" | "over" | "til" | "bi"
                  | "rund" | "eks" | "za" | "durant" | "trans" | "langs" | "vers"
-                 | "trots" | "segun" | "inklusiv" | "in plaza fon"
+                 | "trots" | "segun" | "inklusiv" | "eksept" | "in plaza fon"
 RelClause      ::= "ke" (NP)? VP | Prep ("ki" | "kual") Clause
 
 VP             ::= ("not")? (Aux)? VerbChain (Complement)*
@@ -483,6 +485,6 @@ Adv            ::= Adj | Adj "li" | TimeAdv | PlaceAdv | DirAdv
 DirAdv         ::= "op" | "ab" | "weg" | "retur" | "avant"
 
 Conj           ::= "i" | "o" | "ale" | "pro dis"
-SubConj        ::= "if" | "pro ke" | "kando" | "mem if" | "durant ke" | "od kando"
+SubConj        ::= "if" | "pro ke" | "kando" | "mem if" | "durant ke" | "min ke" | "od kando"
 QWord          ::= "ki" | "ke" | "wo" | "kando" | "komo" | "kuanto" | "kual" | "pro ke"
 ```

@@ -33,6 +33,7 @@ Goals: fill the gaps in the language specification, make the existing words foll
 - A *g* pronounced /dʒ/ stays `g` (`gin`, `mesage`); only a *j* pronounced /dʒ/ becomes `dj` (`djez`).
 - `chemia` and `psichologi` keep their `ch`, as named exceptions.
 - An *s* pronounced /z/ stays `s` in new words (`museum`, `president`). Older words with `z`, such as `muzik`, don't change.
+- `cent` keeps its *c*, as the one exception.
 - Capital letters are only for the start of a sentence and for names. Days, months and nationalities have a small letter.
 
 ### Vocabulary
@@ -42,7 +43,8 @@ Goals: fill the gaps in the language specification, make the existing words foll
   - compounds: `bus stop` → `busstop`, `gast dom` → `gastdom`, `led krem` → `ledkrem`, `temp plan` → `tempplan`, `walk weg` → `walkweg`
   - verbs: `klimer` → `klim`, `floter` → `flot`, `protekter` → `proteger`, `elekter` → `eleger`
   - other: `naturli` → `naturalli`, `multi dank` → `mult dank`, `dolorios` → `doloros`
-- 150 more English words lead to a Uro word that existed already, such as *purchase* (`kuper`), *journey* (`travel`) and *soil* (`tera`). Uro now covers 1445 of the 2000 words in the New General Service List.
+- 150 more English words lead to a Uro word that existed already, such as *purchase* (`kuper`), *journey* (`travel`) and *soil* (`tera`).
+- 100 new words from the New General Service List, such as `pausa`, `limit`, `funkzion`, `inkom` and `znak`. Uro now covers 1563 of its 2000 words.
 
 ---
 

@@ -48,7 +48,7 @@ All other vowel combinations are pronounced as separate syllables: `ninio` = *ni
 | `ch` | /tʃ/ as in *church* | `chiko`, `chika` |
 | `sh` | /ʃ/ as in *ship* | `sharp`, `mashina` (also for Slavic *sz/š*, German *sch*) |
 
-- `c` appears **only** in the digraph `ch`. The sound /s/ is always `s` (`sol`, `sistem`), a Latin *c* before *e* or *i* is `z` (`ziti`, `dezember`, `zigarete`), and /k/ is always `k` (`kafe`, `elektrik`).
+- `c` appears **only** in the digraph `ch`. The coin `cent` is the one exception: it keeps its worldwide spelling and is read /sent/, because `zent` is *hundred*. The sound /s/ is always `s` (`sol`, `sistem`), a Latin *c* before *e* or *i* is `z` (`ziti`, `dezember`, `zigarete`), and /k/ is always `k` (`kafe`, `elektrik`).
 - `q`, `x` and `y` are not used in Uro words. They appear only in unadapted proper names (`New York`).
 - There is no letter for /ʒ/ as in *measure*. Source words with that sound take `z`: `bagaz`, `zaba` (Slavic *żaba/žaba*).
 - `ng` is /ŋg/ or /ŋ/ (`jung`, `long`). Both are fine.

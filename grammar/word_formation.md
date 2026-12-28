@@ -64,6 +64,7 @@ All affixes are taken from international vocabulary, so a learner recognizes the
 | `somun` / `nulun` | some/no one | someone / nobody | English *someone*, *no one* |
 | `in plaza fon` | in place of | instead of | Dutch *in plaats van*, Danish *i stedet for*, Romanian *în loc de*, Russian *vmesto*, Croatian *umjesto* |
 | `mem if` | even if | although | Danish *selv om*, French *même si*, Czech *i když*, Croatian *iako* |
+| `min ke` | less that | unless | French *à moins que*, Spanish *a menos que*, Italian *a meno che* |
 | `durant ke` | during that | while | French *pendant que*, Spanish *mientras que* |
 | `od kando` | from when | since | Italian *da quando*, Polish *od kiedy*, Croatian *otkad* |
 | `un temp` | one time | once | Spanish *una vez*, French *une fois*, German *einmal*, Swedish *en gång* |
