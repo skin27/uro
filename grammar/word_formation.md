@@ -93,7 +93,8 @@ International words are taken from the shared European form and adapted with the
 | *x* | `ks` | taxi → `taksi`, example → `eksampel` |
 | *ph* | `f` | telephone → `telefon`, photo → `foto` |
 | *th* | `t` | technology → `teknologi`, theme → `tema` |
-| *z* pronounced /z/ in the source | `z` | music → `muzik` |
+| *z* in the source | `z` | zebra → `zebra`, organize → `organizer` |
+| *s* in the source, also when pronounced /z/ | `s` | museum → `museum`, visit → `visiter`; older words such as `muzik` and `rezultat` keep their `z` |
 | *-age* pronounced /ʒ/, as in French | `-az` | baggage → `bagaz`, garage → `garaz` |
 | *-age* pronounced /dʒ/, as in English | `-age` | message → `mesage` |
 

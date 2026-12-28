@@ -31,6 +31,7 @@ Goals: fill the gaps in the language specification, make the existing words foll
 - *qu* is always `ku`, with `kwestia` as the one exception.
 - A *g* pronounced /dʒ/ stays `g` (`gin`, `mesage`); only a *j* pronounced /dʒ/ becomes `dj` (`djez`).
 - `chemia` and `psichologi` keep their `ch`, as named exceptions.
+- An *s* pronounced /z/ stays `s` in new words (`museum`, `president`). Older words with `z`, such as `muzik`, don't change.
 - Capital letters are only for the start of a sentence and for names. Days, months and nationalities have a small letter.
 
 ---

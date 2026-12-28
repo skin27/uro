@@ -80,6 +80,7 @@ New words, especially international ones, are adapted with these rules (see also
 | `g` pronounced /dʒ/ | `g`, read as /g/ | gin → `gin`, budget → `budget`, origin → `origin`, message → `mesage` |
 | `g`, `ż`, `ž` pronounced /ʒ/ | `z` | French *bagage* → `bagaz`, *garage* → `garaz`, *étage* → `etaz` |
 | `y` as a vowel | `i` | family → `famili`, city → `ziti`, system → `sistem` |
+| `s` pronounced /z/ | `s`, read as /s/ | museum → `museum`, president → `president`, laser → `laser`. Some older words have `z` and keep it: `muzik`, `rezultat`, `razon`. *-sion* is always `-zion` |
 | `ph` | `f` | telephone → `telefon` |
 | `ou` | `u` | tourist → `turist`, shoulder → `shulder`, source → `surza` |
 | `-le` at the end | `-el` | example → `eksampel`, uncle → `unkel`, apple → `apel` |
