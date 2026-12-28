@@ -37,6 +37,11 @@ Goals: fill the gaps in the language specification, make the existing words foll
 
 ### Vocabulary
 
+- **Breaking**: 20 existing words changed, so that they follow the rules (see [`plans/review_0.7.md`](../plans/review_0.7.md)):
+  - spelling: `kvitanz` → `kuitanz`, `etazh` → `etaz`, `zhaba` → `zaba`, `budjet` → `budget`, `manajement` → `management`, `manejor` → `manager`, `bransh` → `branch`, `sandvich` → `sandwich`
+  - compounds: `bus stop` → `busstop`, `gast dom` → `gastdom`, `led krem` → `ledkrem`, `temp plan` → `tempplan`, `walk weg` → `walkweg`
+  - verbs: `klimer` → `klim`, `floter` → `flot`, `protekter` → `proteger`, `elekter` → `eleger`
+  - other: `naturli` → `naturalli`, `multi dank` → `mult dank`, `dolorios` → `doloros`
 - 150 more English words lead to a Uro word that existed already, such as *purchase* (`kuper`), *journey* (`travel`) and *soil* (`tera`). Uro now covers 1445 of the 2000 words in the New General Service List.
 
 ---

@@ -14,7 +14,7 @@ All affixes are taken from international vocabulary, so a learner recognizes the
 | Suffix | Meaning | Examples |
 |--------|---------|----------|
 | `-ist` | person: profession, follower | `turist`; `artist`; `jornalist` |
-| `-or` | person or thing that acts; replaces the verb ending `-er` or follows a bare root | `autor`, `direktor`, `aktor`; `speler` → `spelor` (player), `trener` → `trenor` (coach, like Romanian *antrenor*), `manejer` → `manejor`, `work` → `workor` |
+| `-or` | person or thing that acts; replaces the verb ending `-er` or follows a bare root | `autor`, `direktor`, `aktor`; `speler` → `spelor` (player), `trener` → `trenor` (coach, like Romanian *antrenor*), `work` → `workor`. An international word keeps its own ending: `manager` |
 | `-zion` | action or result (English *-tion*, *-sion*) | `nazion`, `stazion`, `informazion` |
 | `-iti` | quality, state (English *-ity*) | `universiti`, `kualiti`, `realiti` |
 | `-ism` | doctrine, system | `turism` |
