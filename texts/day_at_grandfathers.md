@@ -17,7 +17,7 @@ Mi pupi drink od de strom i salter in de blato.
 Dan de klima kamber rapidli: grand nubes kover de sol, i we hor tonder.
 Un bliz briler over de vale, i we korer a de dom, mokri i fatigado.
 In de vecher, al ludi sit bi de stufa.
-Granpapa dir un star histori, granmama koser un wol sok, i de pupi slap op mi futs.
+Granpapa dir un star histori, granmama koser un wolsok, i de pupi slap op mi futs.
 
 ## English
 
@@ -47,5 +47,5 @@ Grandfather tells an old story, Grandmother sews a wool sock, and the puppy slee
 | `fakter to walk` | causative: `fakter` + object + bare verb |
 | `rapidli` | adverb, default (`-li`) |
 | `pro ke` | *because* |
-| `wol sok` | compound, with the modifier first |
+| `wolsok` | compound of two short words, with the modifier first |
 | `medio den` | transparent phrase "middle day" = noon |

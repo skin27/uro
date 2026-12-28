@@ -13,16 +13,17 @@ All affixes are taken from international vocabulary, so a learner recognizes the
 
 | Suffix | Meaning | Examples |
 |--------|---------|----------|
-| `-ist` | person: profession, follower | `piano` → `pianist`; `turist`; `artist` |
-| `-or` | person or thing that acts; replaces the verb ending `-er` or follows a bare root | `autor`, `direktor`, `aktor`; `speler` → `spelor` (player), `trener` → `trenor` (coach, like Romanian *antrenor*), `manejer` → `manejor`, `work` → `workor` |
+| `-ist` | person: profession, follower | `turist`; `artist`; `jornalist` |
+| `-or` | person or thing that acts; replaces the verb ending `-er` or follows a bare root | `autor`, `direktor`, `aktor`; `speler` → `spelor` (player), `trener` → `trenor` (coach, like Romanian *antrenor*), `work` → `workor`. An international word keeps its own ending: `manager` |
 | `-zion` | action or result (English *-tion*, *-sion*) | `nazion`, `stazion`, `informazion` |
 | `-iti` | quality, state (English *-ity*) | `universiti`, `kualiti`, `realiti` |
-| `-ism` | doctrine, system | `turism`, `sozialism` |
+| `-ism` | doctrine, system | `turism` |
 | `-logi` | field of study | `biologi`, `teknologi` |
 | `-al` | adjective: "relating to" | `nazional`, `normal`, `zentral` |
 | `-ik` | adjective: "of the kind" | `elektrik`, `publik`, `klasik` |
 | `-iv` | adjective: "tending to" | `aktiv`, `positiv` |
-| `-li` | adverb (optional variant) | `rapid` → `rapidli`, `feli` → `felili` |
+| `-li` | adverb (default; the variant is the bare adjective) | `rapid` → `rapidli`, `feli` → `felili` |
+| `-ado` | adjective: resulting state; also makes the passive ([`grammar.md`](grammar.md) §7) | `okupado` (busy), `maritado` (married), `skriber` → `skribado` (written) |
 | `-a` | female (optional) | `chiko` → `chika`, `on` → `ona` |
 | `-ed` | past tense (variant; the default past is `haf` + verb) | `work` → `worked`, `vider` → `videred` |
 
@@ -44,7 +45,11 @@ All affixes are taken from international vocabulary, so a learner recognizes the
 ## 3. Verb roots, conversion and compounds
 
 - **Verb root as noun**: dropping the verb ending `-er` gives the noun. `finer` (end) → `fin` (end). A bare-root verb is its own noun: `work`, `help`, `drink`.
-- **Compounds** are written as separate words, with the modifier first (as with adjectives): `skola bus` (school bus), `telefon numer` (phone number).
+- **Compounds** have the modifier first, as with adjectives. There are three cases:
+  - **Two words** by default: `skola bus` (school bus), `telefon numer` (phone number), `hand bagaz` (hand luggage).
+  - **One word** when both parts are nouns or verb roots of one syllable: `gast` + `dom` → `gastdom` (guesthouse), `bus` + `stop` → `busstop`, `slap` + `rom` → `slaprom` (bedroom). A double letter stays where the parts meet.
+  - **One word** when Uro takes the whole word from another language: `regenbog` (German *Regenbogen*, Dutch *regenboog*), `autostrada`, `pasword`.
+- An adjective + noun is not a compound and always stays two words: `prim nom` (first name), `fri temp` (free time), `half insel` (peninsula). The same goes for the phrases below.
 - **Transparent phrases** replace many irregular words of the natural languages. Each copies a pattern that all three families already use:
 
 | Uro | Literally | English | Same pattern in |
@@ -59,6 +64,7 @@ All affixes are taken from international vocabulary, so a learner recognizes the
 | `somun` / `nulun` | some/no one | someone / nobody | English *someone*, *no one* |
 | `in plaza fon` | in place of | instead of | Dutch *in plaats van*, Danish *i stedet for*, Romanian *în loc de*, Russian *vmesto*, Croatian *umjesto* |
 | `mem if` | even if | although | Danish *selv om*, French *même si*, Czech *i když*, Croatian *iako* |
+| `min ke` | less that | unless | French *à moins que*, Spanish *a menos que*, Italian *a meno che* |
 | `durant ke` | during that | while | French *pendant que*, Spanish *mientras que* |
 | `od kando` | from when | since | Italian *da quando*, Polish *od kiedy*, Croatian *otkad* |
 | `un temp` | one time | once | Spanish *una vez*, French *une fois*, German *einmal*, Swedish *en gång* |
@@ -88,7 +94,10 @@ International words are taken from the shared European form and adapted with the
 | *x* | `ks` | taxi → `taksi`, example → `eksampel` |
 | *ph* | `f` | telephone → `telefon`, photo → `foto` |
 | *th* | `t` | technology → `teknologi`, theme → `tema` |
-| *z* pronounced /z/ in the source | `z` | music → `muzik` |
+| *z* in the source | `z` | zebra → `zebra`, organize → `organizer` |
+| *s* in the source, also when pronounced /z/ | `s` | museum → `museum`, visit → `visiter`; older words such as `muzik` and `rezultat` keep their `z` |
+| *-age* pronounced /ʒ/, as in French | `-az` | baggage → `bagaz`, garage → `garaz` |
+| *-age* pronounced /dʒ/, as in English | `-age` | message → `mesage` |
 
 Rules for choosing the form:
 1. Prefer the form that is **shared by most of the Germanic, Romance and Slavic languages** (e.g. `bilet`: Polish *bilet*, Russian *bilet*, Romanian *bilet*, French *billet*, Danish *billet*, Swedish *biljett*).
@@ -130,6 +139,7 @@ Uro does not copy every English distinction. When the main language families use
 | `konduzer` | drive, lead | Spanish *conducir*, Portuguese *conduzir*, Romanian *a conduce* |
 | `paser` | pass, happen | Spanish *pasar*, Portuguese *passar*, German *passieren* |
 | `prober` | try, prove | Italian *provare*, Spanish *probar*, Portuguese *provar* |
+| `lanzer` | throw, launch | Spanish *lanzar*, Italian *lanciare*, French *lancer* |
 | `biter` | beat, hit | Czech *bít*, Polish *bić*, Russian *bit'* |
 | `aparer` | appear, seem | English *appear*, French *paraître* |
 | `kontroler` | control, check | German *kontrollieren*, Dutch *controleren*, Polish *kontrolować* |
@@ -146,6 +156,14 @@ The same goes for other words. One form may carry two meanings when a main langu
 | `lingua` | language, tongue | Italian *lingua*, French *langue*, Polish *język*, Russian *jazyk* |
 | `mir` | peace, world | Russian *mir* |
 | `karta` | card, map | Italian *carta*, Polish *karta*, German *Karte* |
+| `obligazion` | duty, obligation, bond (loan) | French *obligation*, Italian *obbligazione*, Spanish *obligación* |
+| `teknik` | technique, technical | French *technique*, Spanish *técnica* / *técnico* |
+| `konsil` | council, advice | French *conseil*, Italian *consiglio*, Dutch *raad*, Russian *sovet* |
+| `posta` | post office, mail | Italian *posta*, French *poste*, German *Post*, Polish *poczta*, Russian *počta* |
+| `folia` | leaf, sheet of paper | French *feuille*, German *Blatt*, Spanish *hoja*, Russian *list* |
+| `president` | president, chairman | French *président*, Italian and Spanish *presidente* |
+| `skala` | ladder, scale | Italian *scala*, Spanish *escala*, Romanian *scară* |
+| `forz` | force, strength | Italian *forza*, Spanish *fuerza*, French *force*, Polish *siła* |
 | `rund` | around, round | English *round*; preposition or adjective |
 
 ### Verb phrases
@@ -155,6 +173,7 @@ The same goes for other words. One form may carry two meanings when a main langu
 | `lever se` | raise oneself | rise, get up | French *se lever*, Spanish *levantarse*, Italian *alzarsi* |
 | `demander se` | ask oneself | wonder | French *se demander*, German *sich fragen*, Spanish *preguntarse* |
 | `ariver a` | arrive at | reach | Spanish *llegar a*, Portuguese *chegar a*, Romanian *a ajunge la* |
+| `go in penzion` | go into retirement | retire | German *in Pension gehen*, Dutch *met pensioen gaan*, Italian *andare in pensione* |
 | `rekener` | re-know | recognize | Dutch *herkennen*, German *erkennen*, Italian *riconoscere* |
 | `diskover` | un-cover | discover | Spanish *descubrir*, German *entdecken*, Russian *otkryvat'* |
 | `plener` | make full (`plen`) | fill | French *remplir*, Polish *napełniać*, Russian *napolnjat'* |

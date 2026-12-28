@@ -13,7 +13,7 @@ The basic rules for the construction of new words is as follows
 
 ### Orthography & Phonetics
 
-Each letter or digraph (`ch`, `sh`, `zh`) always has the same sound, so a word is read as it is written. A few letters have one accepted alternative, such as `w` (/w/ or /v/) and `z` (/ts/ or /z/). See **[`grammar/pronunciation.md`](grammar/pronunciation.md)** for the full letter-to-sound table, stress rule and spelling rules.
+Each letter or digraph (`ch`, `sh`) always has the same sound, so a word is read as it is written. A few letters have one accepted alternative, such as `w` (/w/ or /v/) and `z` (/ts/ or /z/). See **[`grammar/pronunciation.md`](grammar/pronunciation.md)** for the full letter-to-sound table, stress rule and spelling rules.
 
 - **`k` vs `c`**: Always use `k` for the hard `/k/` sound (e.g. `kalendar`, `klub`, `koktail`, `blanko`). Use `s` for `/s/` (e.g. `sol`, `sistem`). A Latin `c` before *e* or *i* becomes `z`, pronounced /ts/ or /z/ (e.g. `ziti`, `dezember`, `zigarete`, `sozial`). `c` is only used in `ch` for `/tʃ/` (e.g. `chiko`, `chika`).
 - **`i` vs `y`**: Do not use `y` for vowel sounds; use `i` instead, both at the end of words (e.g. `famili`, `ziti`, `enemi`, `universiti`, `wiski`) and internally (e.g. `sistem`).
@@ -33,14 +33,15 @@ See **[`grammar/grammar.md`](grammar/grammar.md)** for the full grammar specific
   - Base forms use either bare roots (`hor`, `go`, `work`) or `-er` (`vider`, `parler`, `speler`, `jester`).
   - Past: `haf vider` by default, or `videred` (`ared`, `hafed`, `kaned` for *was*, *had*, *could*). Future: `wil vider` by default, or `go vider`. Conditional: `wud vider`.
   - Modals take a bare verb (`Je voler go.`); `las` + object + verb means *let* (`Las nos go!`); the imperative is the base form (`Go!`).
+  - Passive: `ar` + verb stem + `-ado` (`De libre ar skribado`), or `oni` + verb (2 variants). *There is* is `to haf`.
 - **Adverbs & Comparison**: `-li` by default, or the bare adjective (`rapidli` / `rapid`); `plus` / `de plus` / `min` / `minst` + adjective, `niz` = than.
 - **Prepositions**: `in`, `fon` (of), `od` (from), `a` (to), `op` (on), `mit` / `bez` (with/without), `pro` (for), `pre` / `post` (before/after), `trans` (across), `vers` (toward), `trots` (despite), …
 - **Conjunctions**: `i`, `o`, `ale`, `if`, `dat` (that), `ke` (which, who) and `niz` (than); compounds such as `mem if` (although) and `durant ke` (while).
 - **Negation**: `not` placed before the verb (`je not vider`); the answer is `no`. Negative words such as `nulting` and `nikdi` replace `not` by default (`je vider nulting`), or can keep it (2 variants).
 - **Questions (2 variants)**: yes/no questions use `SVO?` by default (`Ju parler Uro?`), or inversion (`Parler ju Uro?`). After a question word the default is inversion (`Wo ar de stazion?`), unless the question word is the object (`Ki ju vider?`). Question words `ki`, `ke`, `wo`, `kando`, `komo`, `kuanto`, `kual`, `pro ke`.
-- **Word Formation**: international affixes (`-ist`, `-zion`, `-iti`, `-ik`, `non-`, `re-`, …) and a conversion table for international words, see [`grammar/word_formation.md`](grammar/word_formation.md).
+- **Word Formation**: international affixes (`-ist`, `-zion`, `-iti`, `-ik`, `non-`, `re-`, …) and a conversion table for international words; compounds are two words, or one when both parts are short (`gastdom`); see [`grammar/word_formation.md`](grammar/word_formation.md).
 
-The language is versioned; see [`grammar/changelog.md`](grammar/changelog.md) and the plan for the next version in [`plans/v0.7.md`](plans/v0.7.md). Sample texts with English translations are in [`texts/`](texts/): [*The North Wind and the Sun*](texts/north_wind_and_sun.md), [*The King and the Beggar*](texts/king_and_beggar.md), [*A Day at Grandfather's*](texts/day_at_grandfathers.md) and [*Bean Soup*](texts/bean_soup.md).
+The language is versioned; see [`grammar/changelog.md`](grammar/changelog.md) and the plan for version 0.7 in [`plans/v0.7.md`](plans/v0.7.md). Sample texts with English translations are in [`texts/`](texts/): [*The North Wind and the Sun*](texts/north_wind_and_sun.md), [*The King and the Beggar*](texts/king_and_beggar.md), [*A Day at Grandfather's*](texts/day_at_grandfathers.md), [*Bean Soup*](texts/bean_soup.md), [*The Exhibition in the Old Factory*](texts/old_factory.md) and [*A Night Without Light*](texts/night_without_light.md).
 
 ## Learn Uro
 
