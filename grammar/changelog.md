@@ -10,9 +10,9 @@ While Uro is below `1.0`, any minor version may still contain breaking changes.
 
 ---
 
-## Unreleased: 0.7
+## 0.7.0 (2026-12-28)
 
-Goals: fill the gaps in the language specification, make the existing words follow it, and add the missing words of the 2000 most common English words (see [`plans/v0.7.md`](../plans/v0.7.md)).
+Goals: fill the gaps in the language specification, make the existing words follow it, and add the missing words of the 2000 most common English words (see [`plans/v0.7.md`](../plans/v0.7.md)). The vocabulary went from 1996 to 2467 different forms.
 
 ### Grammar
 
@@ -43,8 +43,9 @@ Goals: fill the gaps in the language specification, make the existing words foll
   - compounds: `bus stop` → `busstop`, `gast dom` → `gastdom`, `led krem` → `ledkrem`, `temp plan` → `tempplan`, `walk weg` → `walkweg`
   - verbs: `klimer` → `klim`, `floter` → `flot`, `protekter` → `proteger`, `elekter` → `eleger`
   - other: `naturli` → `naturalli`, `multi dank` → `mult dank`, `dolorios` → `doloros`
-- 150 more English words lead to a Uro word that existed already, such as *purchase* (`kuper`), *journey* (`travel`) and *soil* (`tera`).
+- 166 more English words lead to a Uro word that existed already, such as *purchase* (`kuper`), *journey* (`travel`) and *soil* (`tera`).
 - 483 new words from the New General Service List, such as `pausa`, `limit`, `funkzion`, `inkom`, `znak`, `wunderbar`, `transport`, `reklama`, `vera`, `fabrik`, `atmosfera`, `krome`, `vistava` and `kern`. Uro now covers the whole list, apart from one word that is skipped on purpose.
+- Two new sample texts in `texts/` that use the new rules: `old_factory.md` (dates, the passive, *there is*, *mine*) and `night_without_light.md` (clock times and the past).
 
 ---
 

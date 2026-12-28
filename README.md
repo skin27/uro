@@ -41,7 +41,7 @@ See **[`grammar/grammar.md`](grammar/grammar.md)** for the full grammar specific
 - **Questions (2 variants)**: yes/no questions use `SVO?` by default (`Ju parler Uro?`), or inversion (`Parler ju Uro?`). After a question word the default is inversion (`Wo ar de stazion?`), unless the question word is the object (`Ki ju vider?`). Question words `ki`, `ke`, `wo`, `kando`, `komo`, `kuanto`, `kual`, `pro ke`.
 - **Word Formation**: international affixes (`-ist`, `-zion`, `-iti`, `-ik`, `non-`, `re-`, …) and a conversion table for international words; compounds are two words, or one when both parts are short (`gastdom`); see [`grammar/word_formation.md`](grammar/word_formation.md).
 
-The language is versioned; see [`grammar/changelog.md`](grammar/changelog.md) and the plan for the next version in [`plans/v0.7.md`](plans/v0.7.md). Sample texts with English translations are in [`texts/`](texts/): [*The North Wind and the Sun*](texts/north_wind_and_sun.md), [*The King and the Beggar*](texts/king_and_beggar.md), [*A Day at Grandfather's*](texts/day_at_grandfathers.md) and [*Bean Soup*](texts/bean_soup.md).
+The language is versioned; see [`grammar/changelog.md`](grammar/changelog.md) and the plan for version 0.7 in [`plans/v0.7.md`](plans/v0.7.md). Sample texts with English translations are in [`texts/`](texts/): [*The North Wind and the Sun*](texts/north_wind_and_sun.md), [*The King and the Beggar*](texts/king_and_beggar.md), [*A Day at Grandfather's*](texts/day_at_grandfathers.md), [*Bean Soup*](texts/bean_soup.md), [*The Exhibition in the Old Factory*](texts/old_factory.md) and [*A Night Without Light*](texts/night_without_light.md).
 
 ## Learn Uro
 
