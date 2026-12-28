@@ -44,7 +44,7 @@ Goals: fill the gaps in the language specification, make the existing words foll
   - verbs: `klimer` → `klim`, `floter` → `flot`, `protekter` → `proteger`, `elekter` → `eleger`
   - other: `naturli` → `naturalli`, `multi dank` → `mult dank`, `dolorios` → `doloros`
 - 150 more English words lead to a Uro word that existed already, such as *purchase* (`kuper`), *journey* (`travel`) and *soil* (`tera`).
-- 300 new words from the New General Service List, such as `pausa`, `limit`, `funkzion`, `inkom`, `znak`, `wunderbar`, `transport`, `reklama`, `vera` and `fabrik`. Uro now covers 1799 of its 2000 words.
+- 400 new words from the New General Service List, such as `pausa`, `limit`, `funkzion`, `inkom`, `znak`, `wunderbar`, `transport`, `reklama`, `vera`, `fabrik`, `atmosfera` and `krome`. Uro now covers 1911 of its 2000 words.
 
 ---
 

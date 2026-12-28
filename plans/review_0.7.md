@@ -325,3 +325,104 @@ A word-by-word review of round 0.7, made with [uro-word-generator](https://githu
 | 32 | typical | tipikal | changed (was tipik) |
 | 32 | factory | fabrik | kept |
 | 32 | judgment | judizio | kept |
+| 33 | proportion / ratio | proporzion | kept |
+| 33 | concentration | konzentrazion | kept |
+| 33 | resident | resident | kept |
+| 33 | opposition | opozizion | kept |
+| 33 | session | sesia | kept |
+| 33 | graduate | absolvent | kept |
+| 33 | increasingly | sempre plus | changed (was plus i plus) |
+| 33 | insist | insister | kept |
+| 33 | license | lizenz | kept |
+| 33 | entry / entrance | entrada | kept |
+| 34 | reduction | redukzion | kept |
+| 34 | respective | respektiv | kept |
+| 34 | musical | muzikal | kept |
+| 34 | appearance | aparenz | kept |
+| 34 | bore | bor | kept |
+| 34 | reasonable | razonabel | kept |
+| 34 | rely | konfider | kept |
+| 34 | presidential | presidenzial | kept |
+| 34 | sequence | sekuenz | kept |
+| 34 | considerable | konsiderabel | kept |
+| 35 | fuel | palivo | changed (was karburant) |
+| 35 | unique | unik | kept |
+| 35 | atmosphere | atmosfera | kept |
+| 35 | practical | praktikal | kept |
+| 35 | mechanism | mekanism | kept |
+| 35 | explanation | eksplikazion | kept |
+| 35 | nowadays | nu den | changed (was in nos dens) |
+| 35 | native | nativ | kept |
+| 35 | succeed | haf sukzes | kept |
+| 35 | cast (actors) | kast | kept |
+| 36 | wild | wild | kept |
+| 36 | intelligence | inteligenz | kept |
+| 36 | terrible | teribel | kept |
+| 36 | online | onlain | kept |
+| 36 | multiple | multipel | kept |
+| 36 | declare | deklarer | kept |
+| 36 | mental | mental | kept |
+| 36 | relief | relif | changed (was alivio) |
+| 36 | personality | personaliti | kept |
+| 36 | row | rai | changed (was red) |
+| 37 | justice | justiz | kept |
+| 37 | constant | konstant | kept |
+| 37 | youth | jugend | kept |
+| 37 | expectation | ekspektazion | kept |
+| 37 | tone | ton | kept |
+| 37 | honor / honour | honor | kept |
+| 37 | electronic | elektronik | kept |
+| 37 | disk | disk | kept |
+| 37 | chemical | chemikal | kept |
+| 37 | somehow | somkomo | kept |
+| 38 | guard | gard | kept |
+| 38 | vision | vizion | kept |
+| 38 | impose | imponer | kept |
+| 38 | minimum | minimum | kept |
+| 38 | variation | variazion | kept |
+| 38 | formal | formal | kept |
+| 38 | verb | verb | kept |
+| 38 | acquisition | akuizizion | kept |
+| 38 | retirement | penzion | kept |
+| 38 | recover | rekuperer | kept |
+| 39 | instruction | instrukzion | kept |
+| 39 | chart | grafik | kept |
+| 39 | absence | absenz | kept |
+| 39 | derive | deriver | kept |
+| 39 | critic | kritikor | kept |
+| 39 | gene | gen | kept |
+| 39 | lean | len | kept |
+| 39 | glance | blik | kept |
+| 39 | ideal | ideal | kept |
+| 39 | neighborhood / neighbourhood | vizinanz | kept |
+| 40 | disappear | disaparer | kept |
+| 40 | compete | konkurer | kept |
+| 40 | representation | representazion | kept |
+| 40 | disorder | disorden | kept |
+| 40 | column | kolumn | kept |
+| 40 | legislation | legislazion | kept |
+| 40 | protest | protest | kept |
+| 40 | illustrate | ilustrer | kept |
+| 40 | observation | observazion | kept |
+| 40 | imply | impliker | kept |
+| 41 | implication | implikazion | kept |
+| 41 | implement | implementer | kept |
+| 41 | approximately | zirka | kept |
+| 41 | maximum | maksimum | kept |
+| 41 | qualify | kualifiker | kept |
+| 41 | regional | regional | kept |
+| 41 | assumption | asumpzion | kept |
+| 41 | temporary | temporar | kept |
+| 41 | attractive | atraktiv | kept |
+| 41 | frequency | frekuenz | kept |
+| 42 | academic | akademik | kept |
+| 42 | county | okrug | kept |
+| 42 | dozen | duzin | kept |
+| 42 | settlement | setlement | kept |
+| 42 | symptom | simptom | kept |
+| 42 | accommodation | akomodazion | kept |
+| 42 | besides | krome | kept |
+| 42 | household | haushold | kept |
+| 42 | tennis | tenis | kept |
+| 42 | emotion | emozion | kept |
+| 42 | commitment | engagement | changed (was angazement) |

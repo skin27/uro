@@ -159,6 +159,9 @@ The same goes for other words. One form may carry two meanings when a main langu
 | `obligazion` | duty, obligation, bond (loan) | French *obligation*, Italian *obbligazione*, Spanish *obligación* |
 | `teknik` | technique, technical | French *technique*, Spanish *técnica* / *técnico* |
 | `konsil` | council, advice | French *conseil*, Italian *consiglio*, Dutch *raad*, Russian *sovet* |
+| `posta` | post office, mail | Italian *posta*, French *poste*, German *Post*, Polish *poczta*, Russian *počta* |
+| `folia` | leaf, sheet of paper | French *feuille*, German *Blatt*, Spanish *hoja*, Russian *list* |
+| `president` | president, chairman | French *président*, Italian and Spanish *presidente* |
 | `skala` | ladder, scale | Italian *scala*, Spanish *escala*, Romanian *scară* |
 | `forz` | force, strength | Italian *forza*, Spanish *fuerza*, French *force*, Polish *siła* |
 | `rund` | around, round | English *round*; preposition or adjective |
@@ -170,6 +173,7 @@ The same goes for other words. One form may carry two meanings when a main langu
 | `lever se` | raise oneself | rise, get up | French *se lever*, Spanish *levantarse*, Italian *alzarsi* |
 | `demander se` | ask oneself | wonder | French *se demander*, German *sich fragen*, Spanish *preguntarse* |
 | `ariver a` | arrive at | reach | Spanish *llegar a*, Portuguese *chegar a*, Romanian *a ajunge la* |
+| `go in penzion` | go into retirement | retire | German *in Pension gehen*, Dutch *met pensioen gaan*, Italian *andare in pensione* |
 | `rekener` | re-know | recognize | Dutch *herkennen*, German *erkennen*, Italian *riconoscere* |
 | `diskover` | un-cover | discover | Spanish *descubrir*, German *entdecken*, Russian *otkryvat'* |
 | `plener` | make full (`plen`) | fill | French *remplir*, Polish *napełniać*, Russian *napolnjat'* |
