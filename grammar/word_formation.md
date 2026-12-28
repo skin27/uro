@@ -156,6 +156,9 @@ The same goes for other words. One form may carry two meanings when a main langu
 | `lingua` | language, tongue | Italian *lingua*, French *langue*, Polish *język*, Russian *jazyk* |
 | `mir` | peace, world | Russian *mir* |
 | `karta` | card, map | Italian *carta*, Polish *karta*, German *Karte* |
+| `obligazion` | duty, obligation, bond (loan) | French *obligation*, Italian *obbligazione*, Spanish *obligación* |
+| `teknik` | technique, technical | French *technique*, Spanish *técnica* / *técnico* |
+| `konsil` | council, advice | French *conseil*, Italian *consiglio*, Dutch *raad*, Russian *sovet* |
 | `skala` | ladder, scale | Italian *scala*, Spanish *escala*, Romanian *scară* |
 | `forz` | force, strength | Italian *forza*, Spanish *fuerza*, French *force*, Polish *siła* |
 | `rund` | around, round | English *round*; preposition or adjective |

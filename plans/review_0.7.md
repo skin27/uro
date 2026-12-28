@@ -225,3 +225,103 @@ A word-by-word review of round 0.7, made with [uro-word-generator](https://githu
 | 22 | component | komponent | kept |
 | 22 | waste (material) | abfal | kept |
 | 22 | extreme | ekstrem | kept |
+| 23 | advertise | fakter reklama | kept |
+| 23 | apparent | aparent | kept |
+| 23 | engage | engager | changed (was angazer) |
+| 23 | district | distrikt | kept |
+| 23 | expand | ekspander | kept |
+| 23 | historical | historik | kept |
+| 23 | delivery | leverans | changed (was livrazon) |
+| 23 | tradition | tradizion | kept |
+| 23 | mostly / mainly | prinzipalli | kept |
+| 23 | council / advice | konsil | changed (was rad) |
+| 24 | troop | tropa | kept |
+| 24 | conclude | konkluder | kept |
+| 24 | finance | finanz | kept |
+| 24 | studio | studio | kept |
+| 24 | bomb | bomb | changed (was bomba) |
+| 24 | export | eksport | kept |
+| 24 | acquire | akuirer | kept |
+| 24 | generate | generer | kept |
+| 24 | tape | teip | kept |
+| 24 | cycle | ziklus | kept |
+| 25 | assess | evaluer | kept |
+| 25 | assessment | evaluazion | kept |
+| 25 | editor | redaktor | kept |
+| 25 | monitor | monitor | kept |
+| 25 | corporate | korporativ | kept |
+| 25 | twice | du temps | kept |
+| 25 | register | register | kept |
+| 25 | regulation | regulazion | kept |
+| 25 | hurt | raner | kept |
+| 25 | opposite | kontrari | kept |
+| 26 | relax | relakser | kept |
+| 26 | careful | prudent | kept |
+| 26 | convince | konvinzer | kept |
+| 26 | arrangement | aranzement | kept |
+| 26 | shock | shok | kept |
+| 26 | oppose | oponer | kept |
+| 26 | relevant | relevant | kept |
+| 26 | consist (of) | konsister | kept |
+| 26 | manner | manier | kept |
+| 26 | locate | lokalizer | kept |
+| 27 | commit | komiter | kept |
+| 27 | commitment | angazement | kept |
+| 27 | domestic | domestik | kept |
+| 27 | protein | protein | kept |
+| 27 | vehicle | vehikul | kept |
+| 27 | literature | literatur | kept |
+| 27 | stare | starer | kept |
+| 27 | freedom | liberti | kept |
+| 27 | quote | ziter | kept |
+| 27 | industrial | industrial | kept |
+| 28 | description | deskripzion | kept |
+| 28 | perspective | perspektiv | kept |
+| 28 | belong | apartener | kept |
+| 28 | comparison | komparazion | kept |
+| 28 | belief / faith | vera | kept |
+| 28 | representative | representant | kept |
+| 28 | signal | signal | kept |
+| 28 | fashion | moda | kept |
+| 28 | interaction | interakzion | kept |
+| 28 | leadership | liderskap | kept |
+| 29 | mobile | mobil | kept |
+| 29 | label | etiket | kept |
+| 29 | internal | intern | kept |
+| 29 | ignore | ignorer | kept |
+| 29 | suspect | suspekter | kept |
+| 29 | definition | definizion | kept |
+| 29 | arrest | arester | kept |
+| 29 | hall | sala | kept |
+| 29 | investigate | investiger | kept |
+| 29 | desk | biurko | changed (was work tabel) |
+| 30 | index | indeks | kept |
+| 30 | recommendation | rekomendazion | kept |
+| 30 | switch | switch | kept |
+| 30 | import | import | kept |
+| 30 | association | asoziazion | kept |
+| 30 | bright | luminos | kept |
+| 30 | predict | predir | kept |
+| 30 | division | divizion | kept |
+| 30 | device | aparat | kept |
+| 30 | definite | definitiv | kept |
+| 31 | analyse | analizer | kept |
+| 31 | commission | komizion | kept |
+| 31 | amaze | erstauner | changed (was udiver) |
+| 31 | combination | kombinazion | kept |
+| 31 | conservative | konservativ | kept |
+| 31 | guarantee | garanti | kept |
+| 31 | rank | rang | kept |
+| 31 | protection | protekzion | kept |
+| 31 | nevertheless | trots dis | kept |
+| 31 | abuse | abus | kept |
+| 32 | yield | rendement | kept |
+| 32 | frame | ram | kept |
+| 32 | afford | permiter se | kept |
+| 32 | brand | brand | kept |
+| 32 | instrument | instrument | kept |
+| 32 | moral | moral | kept |
+| 32 | approve | aprober | kept |
+| 32 | typical | tipikal | changed (was tipik) |
+| 32 | factory | fabrik | kept |
+| 32 | judgment | judizio | kept |
