@@ -10,7 +10,7 @@ While Uro is below `1.0`, any minor version may still contain breaking changes.
 
 ---
 
-## 0.7.0 (2026-12-28)
+## 0.7.0 (2026-12-29)
 
 Goals: fill the gaps in the language specification, make the existing words follow it, and add the missing words of the 2000 most common English words (see [`plans/v0.7.md`](../plans/v0.7.md)). The vocabulary went from 1996 to 2467 different forms.
 
