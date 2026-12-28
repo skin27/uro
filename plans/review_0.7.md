@@ -125,3 +125,103 @@ A word-by-word review of round 0.7, made with [uro-word-generator](https://githu
 | 12 | title | titel | kept |
 | 12 | transfer | transfer | kept |
 | 12 | sector | sektor | kept |
+| 13 | wonderful | wunderbar | kept |
+| 13 | copy | kopi | kept |
+| 13 | annual / yearly | anual | kept |
+| 13 | block | blok | kept |
+| 13 | ensure | asekurer | kept |
+| 13 | transport | transport | kept |
+| 13 | procedure | prozedur | kept |
+| 13 | connect | konekter | kept |
+| 13 | connection | konekzion | kept |
+| 13 | otherwise | alterli | kept |
+| 14 | aware | konsient | kept |
+| 14 | appeal | apelo | kept |
+| 14 | alternative | alternativ | kept |
+| 14 | status | status | kept |
+| 14 | deliver | livrer | kept |
+| 14 | tour | tur | kept |
+| 14 | intend | intender | kept |
+| 14 | farm | farm | kept |
+| 14 | overall | in general | kept |
+| 14 | moreover / furthermore | in plus | kept |
+| 15 | expression | eksprezion | kept |
+| 15 | decrease / decline | diminuer | kept |
+| 15 | responsible | responsabel | kept |
+| 15 | grant (money) | grant | kept |
+| 15 | category | kategori | kept |
+| 15 | fair (just) | fair | kept |
+| 15 | attitude | atitud | kept |
+| 15 | band (music) | band | kept |
+| 15 | importance | importanz | kept |
+| 15 | perfect | perfekt | kept |
+| 16 | presence | presenz | kept |
+| 16 | progress | progres | kept |
+| 16 | advertisement / ad | reklama | kept |
+| 16 | double | dubel | kept |
+| 16 | nuclear | nuklear | kept |
+| 16 | extent | omfang | kept |
+| 16 | satisfy | satisfazer | kept |
+| 16 | suit (clothes) | kostum | kept |
+| 16 | spot (stain) | flek | kept |
+| 16 | regular | regular | kept |
+| 17 | excite | eksiter | kept |
+| 17 | concept | konzept | kept |
+| 17 | initial | inizial | kept |
+| 17 | technique | teknik | kept |
+| 17 | apart | apart | kept |
+| 17 | cool | kul | kept |
+| 17 | suggestion | sugestia | kept |
+| 17 | distance | distanz | kept |
+| 17 | conflict | konflikt | kept |
+| 17 | excellent | ekselent | kept |
+| 18 | favor / favour | favor | kept |
+| 18 | eventually | in fin | kept |
+| 18 | chapter | kapitel | kept |
+| 18 | adopt | adopter | kept |
+| 18 | camp | kamp | kept |
+| 18 | feed | kormer | kept |
+| 18 | surround | okruzer | kept |
+| 18 | fee | tarif | kept |
+| 18 | expense | spesa | kept |
+| 18 | shift (at work) | shift | changed (was smena) |
+| 19 | contribute | kontribuer | kept |
+| 19 | contribution | kontribuzion | kept |
+| 19 | solve / resolve | resolver | kept |
+| 19 | lesson | lekzion | kept |
+| 19 | circumstance | okolnost | kept |
+| 19 | confirm | konfirmer | kept |
+| 19 | pop (music) | pop | kept |
+| 19 | variable | variabel | kept |
+| 19 | reaction | reakzion | kept |
+| 19 | consequence | konsekuenz | kept |
+| 20 | volume | volum | kept |
+| 20 | trend | trend | kept |
+| 20 | mass | masa | kept |
+| 20 | vary | varier | kept |
+| 20 | duty / obligation | obligazion | kept |
+| 20 | survive | surviver | changed (was overviver) |
+| 20 | employ | emplojer | kept |
+| 20 | essential | esenzial | kept |
+| 20 | critical | kritik | kept |
+| 20 | fan (supporter) | fan | kept |
+| 21 | relative (not absolute) | relativ | kept |
+| 21 | equal | egal | kept |
+| 21 | somewhere / anywhere | somwo | kept |
+| 21 | pleasure | plezir | kept |
+| 21 | promote | promover | kept |
+| 21 | background | bakgrund | kept |
+| 21 | union | union | kept |
+| 21 | appreciate | aprezier | kept |
+| 21 | enable | fakter posibel | kept |
+| 21 | package | paket | kept |
+| 22 | shareholder | akzionar | kept |
+| 22 | investigation | investigazion | kept |
+| 22 | attract | atrakter | kept |
+| 22 | afraid | haf strah | kept |
+| 22 | consideration | konsiderazion | kept |
+| 22 | settle (in a place) | setler | changed (was naseler) |
+| 22 | powerful | potent | kept |
+| 22 | component | komponent | kept |
+| 22 | waste (material) | abfal | kept |
+| 22 | extreme | ekstrem | kept |

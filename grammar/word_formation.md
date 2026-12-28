@@ -139,6 +139,7 @@ Uro does not copy every English distinction. When the main language families use
 | `konduzer` | drive, lead | Spanish *conducir*, Portuguese *conduzir*, Romanian *a conduce* |
 | `paser` | pass, happen | Spanish *pasar*, Portuguese *passar*, German *passieren* |
 | `prober` | try, prove | Italian *provare*, Spanish *probar*, Portuguese *provar* |
+| `lanzer` | throw, launch | Spanish *lanzar*, Italian *lanciare*, French *lancer* |
 | `biter` | beat, hit | Czech *bít*, Polish *bić*, Russian *bit'* |
 | `aparer` | appear, seem | English *appear*, French *paraître* |
 | `kontroler` | control, check | German *kontrollieren*, Dutch *controleren*, Polish *kontrolować* |
@@ -155,6 +156,8 @@ The same goes for other words. One form may carry two meanings when a main langu
 | `lingua` | language, tongue | Italian *lingua*, French *langue*, Polish *język*, Russian *jazyk* |
 | `mir` | peace, world | Russian *mir* |
 | `karta` | card, map | Italian *carta*, Polish *karta*, German *Karte* |
+| `skala` | ladder, scale | Italian *scala*, Spanish *escala*, Romanian *scară* |
+| `forz` | force, strength | Italian *forza*, Spanish *fuerza*, French *force*, Polish *siła* |
 | `rund` | around, round | English *round*; preposition or adjective |
 
 ### Verb phrases
