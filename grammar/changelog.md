@@ -10,7 +10,13 @@ While Uro is below `1.0`, any minor version may still contain breaking changes.
 
 ---
 
-## Unreleased: 0.6
+## Unreleased: 0.7
+
+Goals: fill the gaps in the language specification, make the existing words follow it, and add the missing words of the 2000 most common English words (see [`plans/v0.7.md`](../plans/v0.7.md)).
+
+---
+
+## 0.6.0 (2026-12-28)
 
 Goal: grow the vocabulary by theme, with words that most Europeans recognize. It went from 1543 to 1996 different forms.
 
@@ -24,19 +30,19 @@ Goal: grow the vocabulary by theme, with words that most Europeans recognize. It
 - 100 words for travel: `flug` (flight), `visa`, `gast dom` (guesthouse), `kamion` (truck), `vid karta` (postcard), and more.
 - 100 words and short phrases for conversation: `hej` (hi), `multi plezant` (nice to meet you), `famili nom` (surname), `kolega` (colleague), `prezenter` (introduce), and more.
 
+### Repository
+
+- The tools moved to their own repository, [uro-word-generator](https://github.com/skin27/uro-word-generator): `tools/coverage.py`, `tools/lint.py`, `tools/kit.py` and the word lists. Mentions of `tools/` below and in `plans/` refer to the old place. `python -m uro_words` in that repository replaces them.
+
 ### Spelling
 
 - `pizza` keeps its double letter, as a named exception next to `zoo` (see [`pronunciation.md`](pronunciation.md)).
 
 ---
 
-## Unreleased: 0.5
+## 0.5.0 (2026-11-01)
 
 Goals: cover the Swadesh 207-word list, make the rules and the words agree, and grow the vocabulary to at least 1500 words (see [`plans/v0.5.md`](../plans/v0.5.md)). `python tools/coverage.py tools/swadesh207.txt` went from 66.3% to 100%.
-
-### Repository
-
-- The tools moved to their own repository, [uro-word-generator](https://github.com/skin27/uro-word-generator): `tools/coverage.py`, `tools/lint.py`, `tools/kit.py` and the word lists. Mentions of `tools/` below and in `plans/` refer to the old place. `python -m uro_words` in that repository replaces them.
 
 ### New words
 
@@ -71,7 +77,7 @@ Goals: cover the Swadesh 207-word list, make the rules and the words agree, and 
 
 ---
 
-## Unreleased: 0.4 review
+## 0.4.0 review (2026-10-31)
 
 A word-by-word review of the 0.4 vocabulary, logged in [`plans/review_0.4.md`](../plans/review_0.4.md).
 
