@@ -6,7 +6,7 @@ Where natural European languages diverge, Uro allows **at most two valid variant
 
 For plurals, the past, the future, adverbs, possessives, questions and negative words, the first form listed is the **default**: the one used in courses, vocabulary tables and texts. The second form stays correct and is understood.
 
-Version: **0.6.0** (see [`changelog.md`](changelog.md)). Pronunciation and spelling: [`pronunciation.md`](pronunciation.md). Word formation: [`word_formation.md`](word_formation.md).
+Version: **0.7.0, in progress** (see [`changelog.md`](changelog.md)). Pronunciation and spelling: [`pronunciation.md`](pronunciation.md). Word formation: [`word_formation.md`](word_formation.md).
 
 ---
 
@@ -196,6 +196,31 @@ The conditional is **`wud` + bare verb**, built like the future with `wil` (Engl
 - `wud` also makes a request polite: `Je wud voler un kafe.` ("I would like a coffee.")
 - `could` in the sense of past ability is the past of `kan`: `je kaned` / `je haf kan` ("I could, I was able to").
 
+### Participle and Passive (2 Valid Variants)
+**`-ado`** on the verb stem makes an adjective for the resulting state, like Spanish *-ado*, Italian *-ato* and Polish *-any*: `skriber` → `skribado` (written), `brek` → `brekado` (broken), `fermer` → `fermado` (closed). It goes before a noun or after `ar`, and never changes:
+- `un brekado okno` ("a broken window")
+- `De porta ar fermado.` ("The door is closed.")
+
+The **passive** is `ar` + `-ado`, in every tense. `per` names who or what did it. The variant is `oni` + verb, for when nobody is named (German *man*, French *on*, Russian and Polish third person plural):
+
+| English | Default | Variant |
+|---------|---------|---------|
+| Uro is spoken here. | `Uro ar parlado hir.` | `Oni parler Uro hir.` |
+| The book was written by my brother. | `De libre ared skribado per mi brat.` | — |
+| The house will be sold. | `De dom wil ar vendado.` | `Oni wil vender de dom.` |
+
+- Adjectives with a form of their own keep it: `rodjen` (born), `open` (open), `drunk` (drunk), `mort` (dead).
+- `-ado` is not the past tense: that is `haf` + verb, or `-ed`.
+- For what is still going on, use a relative clause: `de man ke work` ("the working man").
+
+### There Is, There Are
+**`to haf`** says that something exists or is present, for one and for more, like French *il y a*, Spanish *hay* and Croatian *ima*:
+- `To haf un bank bi de stazion.` ("There is a bank near the station.")
+- `To haf un toalet hir?` / `Haf to un toalet hir?` ("Is there a toilet here?")
+- `To hafed mult ludi.` ("There were many people.") / `To haf nul melk.` ("There is no milk.")
+
+`To haf …` can also mean *it has*; the context tells them apart. `To ar un bank` means "It is a bank".
+
 ### Modal Verbs & Verb Chains
 A modal or other verb is followed directly by the **bare verb**. There is no infinitive marker like *to* or *zu*:
 - `Je voler go.` ("I want to go.")
@@ -281,7 +306,7 @@ Prepositions are **invariant** and always precede their noun phrase ([`prepositi
 | `pre` / `post` | before / after | `pre de den`, `post de work` |
 | `inter` | between | `inter de doms` |
 | `kontra` | against | `kontra de wind` |
-| `per` | through, by, per | `per de porta`, `per tren`, `ten euro per den` |
+| `per` | through, by, per | `per de porta`, `per tren`, `ten euros per den` |
 | `under` / `over` | under / over, above, about | `under de baum`; `un libre over Europa` |
 | `til` | until, till | `til morgen` |
 | `bi` | at, by, near | `bi de porta`, `bi mi mama` |
@@ -294,13 +319,13 @@ Prepositions are **invariant** and always precede their noun phrase ([`prepositi
 | `vers` | toward | `vers de stazion` |
 | `trots` | despite | `trots de regen` (German *trotz*, Swedish *trots*) |
 | `segun` | according to | `segun de doktor` |
-| `inklusiv` | including | `ten euro, inklusiv de te` |
+| `inklusiv` | including | `ten euros, inklusiv de te` |
 | `in plaza fon` | instead of | `te in plaza fon kafe` |
 
 - **Possession** is expressed with `fon`: `de nom fon de chiko` ("the boy's name"). There is no `'s` ending.
 - Uro never contracts a preposition with an article (no *du/del/zum*): `fon de`, `a de`, `in de`.
 - `in` and `eks` also mean *inside* and *outside*; `inter` also means *among*.
-- **Ago** is `pre` + a time: `pre tri ano` ("three years ago"), like German *vor drei Jahren*, Czech *před třemi lety* and Serbian *pre tri godine*.
+- **Ago** is `pre` + a time: `pre tri anos` ("three years ago"), like German *vor drei Jahren*, Czech *před třemi lety* and Serbian *pre tri godine*.
 - **Direction adverbs**: `op` (up) and `ab` (down, off) are used without a noun, like German *auf und ab* and Dutch *op en af*: `On go op i ab.` ("He walks up and down."), `Nemer ab tu mantel.` ("Take off your coat.") Other direction adverbs are `weg` (away), `retur` (back) and `avant` (ahead, forward); see [`adverbs.md`](../basic/adverbs.md).
 
 ---
@@ -337,6 +362,10 @@ Prepositions are **invariant** and always precede their noun phrase ([`prepositi
 Three short words introduce subordinate clauses:
 - **That-clause**: `dat`, like Dutch *dat* and German *dass*: `Je penser dat on ar hir.` ("I think that he is here.") `dat` is also the demonstrative *that*, as in Dutch and English.
 - **Relative clause**: `ke`, like Romance *que/che*: `De man ke ju vider ar mi brat.` ("The man that you see is my brother.") `ke` also stays in the compounds `pro ke` (because), `durant ke` (while) and `al ke` (whatever).
+- **Relative clause with a preposition**: preposition + `ki` for people and `kual` for things, like French *avec qui* and *dans lequel*. `ke` can't follow a preposition here, because `pro ke` and `durant ke` are conjunctions. *Whose* is `fon ki`, as in questions:
+  - `de man mit ki je work` ("the man I work with")
+  - `de dom in kual je viver` ("the house I live in")
+  - `de chika fon ki je kener de papa` ("the girl whose father I know")
 - **Comparison**: `niz`, like Polish *niż* and Czech *než*: `On ar plus grand niz je.` ("He is taller than me.")
 
 Indirect questions use the question word directly: `Je not kener wo on ar.` ("I don't know where he is.")
@@ -353,12 +382,32 @@ Indirect questions use the question word directly: `Je not kener wo on ar.` ("I 
 - **Larger numbers** are written big to small, units last (no German/Dutch reversal): `duti un` (21), `zent triti du` (132), `mil nin zent ninti nin` (1999).
 - `zent` (100), `mil` (1000), `milion` (10⁶), `miliard` (10⁹). Uro uses `miliard` to avoid the *billion* ambiguity.
 - **Ordinals**: `prim` (first) and `sekund` (second) are irregular, as in nearly every European language. All others take **`-de`**: `tride`, `firde`, `fifde`, `tende`. Uro does not use `-te`, which would sound almost the same as the tens (`fifti` vs *fifte*).
+- A noun after a number is **plural**, except after `un`: `du vakas`, `tri urs` (three hours), `ten euros`.
+
+### Clock Times
+A time is the hour + `ur` + the minutes, in the order in which it is written. `ur` stays singular here, so `tri ur` is three o'clock and `tri urs` is three hours:
+
+| Time | Uro |
+|------|-----|
+| What time is it? | `Ke ur ar to?` |
+| It is 3:00. | `To ar tri ur.` |
+| 3:10 | `tri ur ten` |
+| 15:30 | `fiften ur triti` |
+| at eight | `bi okt ur`, or short `bi okt` |
+
+Uro has no *half three*: it means 2:30 in German and Dutch, and 3:30 in English.
+
+### Dates
+A date is the day as a plain number + the month + the year. *On* is `op`, for dates and for days:
+- `op fif mai` ("on 5 May"), `op sunden` ("on Sunday")
+- `monden, fif mai du mil duti set` ("Monday 5 May 2027")
+- `in mai` ("in May"), `in du mil duti set` ("in 2027")
 
 ---
 
 ## 13. Word Formation
 
-New words are derived with a small set of internationally recognizable affixes, such as `-ist`, `-or`, `-zion`, `-iti`, `-ism`, `-logi`, `-al`, `-ik`, `-iv`, `non-` and `re-`, and with transparent compounds (`dis den` "today", `fon novo` "again"). Nouns made from a Uro verb **never** use `-er`, because that is the verb ending. See [`word_formation.md`](word_formation.md).
+New words are derived with a small set of internationally recognizable affixes, such as `-ist`, `-or`, `-zion`, `-iti`, `-ism`, `-logi`, `-al`, `-ik`, `-iv`, `-ado`, `non-` and `re-`, and with transparent phrases (`dis den` "today", `od novo` "again"). Nouns made from a Uro verb **never** use `-er`, because that is the verb ending. See [`word_formation.md`](word_formation.md).
 
 ---
 
@@ -373,13 +422,13 @@ Short function words are reserved. A new content word must not take any of these
 | Possessives | `mi`, `tu`, `su` |
 | Demonstratives & quantifiers | `dis`, `dat`, `al`, `som`, `mult`, `poko`, `nul`, `kada`, `alter`, `ambo`, `vari` |
 | Determiner-like adjectives | `idem`, `tal`, `propri` |
-| Degree | `plus`, `min`, `minst`, `multi`, `so`, `zu`, `skoro`, `mem` |
+| Degree | `plus`, `min`, `minst`, `multi`, `so`, `zu`, `genug`, `skoro`, `mem`, `ever` |
 | Verbs & auxiliaries | `ar`, `haf`, `wil`, `go`, `kan`, `mus`, `dever`, `treb`, `wud`, `las` |
 | Negation & answers | `not`, `no`, `ja` |
 | Prepositions | `in`, `fon`, `od`, `a`, `op`, `mit`, `bez`, `pro`, `pre`, `post`, `inter`, `kontra`, `per`, `under`, `over`, `til`, `bi`, `rund`, `eks`, `za`, `durant`, `trans`, `langs`, `vers`, `trots`, `segun`, `inklusiv` |
 | Direction adverbs | `ab` (and `op`, above) |
 | Conjunctions | `i`, `o`, `ale`, `if`, `dat`, `ke`, `niz`, `kando`, `jak` |
-| Question words | `ki`, `wo`, `kuanto`, `kual` |
+| Question words | `ki`, `wo`, `komo`, `kuanto`, `kual` |
 
 One exception: `rund` is both the preposition *around* (`rund de ziti`) and the adjective *round* (`un rund tabel`), as English *round* can be both.
 
@@ -389,41 +438,48 @@ One exception: `rund` is both the preposition *around* (`rund de ziti`) and the 
 
 ```ebnf
 Sentence       ::= Declarative "." | Question "?" | Imperative "!"
-Declarative    ::= (Adv)? Clause (Conj Clause)*
+Declarative    ::= (SubClause ",")? (Adv)? Clause (Conj Clause | SubClause)*
 Clause         ::= NP VP
+SubClause      ::= SubConj Clause
 Question       ::= Clause
                  | Verb NP (Complement)*
                  | QWord (Clause | VP | Verb NP (Complement)*)
 Imperative     ::= ("not")? VerbChain (Complement)*
 
-NP             ::= Pronoun
-                 | (Determiner)? (Quantifier)? (AdjP)* Noun (PP)* (RelClause)?
+NP             ::= SimpleNP (("i" | "o") SimpleNP)*
+                 | "o" SimpleNP "o" SimpleNP | "not" SimpleNP "not" SimpleNP
+                 | "ambo" SimpleNP "i" SimpleNP
+SimpleNP       ::= Pronoun
+                 | (Determiner)? (Quantifier)? (AdjP)* Compound (PP)* (RelClause)?
+Compound       ::= (Noun)* Noun
 Determiner     ::= "un" | "de" | Possessive | Demonstrative
 Demonstrative  ::= "dis" | "dat"
 Quantifier     ::= "al" | "som" | "mult" | "poko" | "nul" | "kada" | "alter" | "ambo" | "vari" | Number
 Possessive     ::= "mi" | "tu" | "ju" | "su" | "on" | "ona" | "to" | "we" | "nos" | "oni"
 Pronoun        ::= "je" | "me" | "ju" | "on" | "ona" | "to" | "it" | "we" | "nos" | "oni" | "se"
-AdjP           ::= (Degree)? Adj
+AdjP           ::= (Degree)? (Adj | Participle)
+Participle     ::= VerbStem "ado"
 Degree         ::= "plus" | "min" | "minst" | "multi" | "so" | "zu" | "genug" | "skoro" | "mem"
 PP             ::= Prep NP
 Prep           ::= "in" | "fon" | "od" | "a" | "op" | "mit" | "bez" | "pro" | "pre" | "post"
                  | "inter" | "kontra" | "per" | "under" | "over" | "til" | "bi"
                  | "rund" | "eks" | "za" | "durant" | "trans" | "langs" | "vers"
                  | "trots" | "segun" | "inklusiv" | "in plaza fon"
-RelClause      ::= "ke" (NP)? VP
+RelClause      ::= "ke" (NP)? VP | Prep ("ki" | "kual") Clause
 
 VP             ::= ("not")? (Aux)? VerbChain (Complement)*
 Aux            ::= "haf" | "wil" | "go" | "wud"
 VerbChain      ::= Verb (Verb)*
 Verb           ::= BaseVerb | BaseVerb "ed"
-Complement     ::= NP | AdjP | PP | Adv | ThatClause | Comparison | Causative
+Complement     ::= NP | AdjP | PP | Adv | ThatClause | IndirectQ | Comparison | Causative
 Causative      ::= NP VerbChain (Complement)*
 ThatClause     ::= "dat" Clause
-Comparison     ::= "niz" NP | "jak" NP
+IndirectQ      ::= ("if" | QWord) Clause
+Comparison     ::= ("niz" | "jak") (NP | Clause)
 Adv            ::= Adj | Adj "li" | TimeAdv | PlaceAdv | DirAdv
 DirAdv         ::= "op" | "ab" | "weg" | "retur" | "avant"
 
-Conj           ::= "i" | "o" | "ale" | "if" | "pro ke" | "kando" | "pro dis"
-                 | "mem if" | "durant ke" | "od kando"
+Conj           ::= "i" | "o" | "ale" | "pro dis"
+SubConj        ::= "if" | "pro ke" | "kando" | "mem if" | "durant ke" | "od kando"
 QWord          ::= "ki" | "ke" | "wo" | "kando" | "komo" | "kuanto" | "kual" | "pro ke"
 ```

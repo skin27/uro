@@ -4,7 +4,7 @@ A short retelling of Aesop's fable *The North Wind and the Sun*, the classic tes
 
 ## Uro
 
-De wind i de sol haf demander: "Ki fon we ar plus sterk?"
+De wind i de sol haf demander: "Ki fon nos ar plus sterk?"
 Dan un man haf kom op de weg, in un warm mantel.
 De wind i de sol haf dir: "De prim ke fakter de man open su mantel, ar de plus sterk."
 De wind haf blaser so sterkli jak on kaned, ale de man haf hold su mantel plus sterkli rund se.
@@ -28,7 +28,7 @@ Therefore the wind said that the sun was the strongest of the two.
 |-----|------|
 | `haf demander`, `haf kom`, `haf blaser`, `haf dir` | past tense, default (`haf` + verb) |
 | `sterkli` | adverb, default (`-li`) |
-| `Ki fon we` | question word `ki` + preposition `fon` (of) + `we` |
+| `Ki fon nos` | question word `ki` + preposition `fon` (of) + `nos` |
 | `plus sterk` / `de plus sterk` | analytic comparison |
 | `so sterkli jak` | equality: *so … jak* |
 | `de prim ke …` | relative clause with `ke` |

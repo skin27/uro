@@ -14,6 +14,25 @@ While Uro is below `1.0`, any minor version may still contain breaking changes.
 
 Goals: fill the gaps in the language specification, make the existing words follow it, and add the missing words of the 2000 most common English words (see [`plans/v0.7.md`](../plans/v0.7.md)).
 
+### Grammar
+
+- **Participle and passive**: `-ado` on a verb stem makes an adjective for the resulting state (`skribado`, `brekado`), and `ar` + `-ado` makes the passive, with `per` for who did it. The variant is `oni` + verb. Eight words had the ending already, without a rule.
+- **There is, there are**: `to haf`.
+- **Relative clause with a preposition**: preposition + `ki` for people and `kual` for things (`de man mit ki je work`).
+- **Clock times and dates**: `tri ur triti` (3:30), `op fif mai`. A noun after a number is plural, so `pre tri ano` in the examples became `pre tri anos`.
+- **Compounds**: one word when both parts are nouns or verb roots of one syllable (`gastdom`, `slaprom`) or when the whole word is a loan (`regenbog`), otherwise two (`skola bus`). The rule used to say two words always.
+- `komo`, `genug` and `ever` are now on the list of reserved words.
+- The EBNF covers a subordinate clause at the start, indirect questions, compounds, `papa i mama`, `o … o`, `not … not`, `ambo … i`, participles and relative clauses with a preposition.
+- Corrected: *again* is `od novo` in `grammar.md` §13 too; `-li` is the default adverb, not the optional one; the texts use the default `nos` after a preposition (`Ki fon nos`).
+
+### Spelling
+
+- **Breaking**: `zh` is gone. /ʒ/ is written `z`, as in `bagaz`.
+- *qu* is always `ku`, with `kwestia` as the one exception.
+- A *g* pronounced /dʒ/ stays `g` (`gin`, `mesage`); only a *j* pronounced /dʒ/ becomes `dj` (`djez`).
+- `chemia` and `psichologi` keep their `ch`, as named exceptions.
+- Capital letters are only for the start of a sentence and for names. Days, months and nationalities have a small letter.
+
 ---
 
 ## 0.6.0 (2026-12-28)

@@ -13,16 +13,17 @@ All affixes are taken from international vocabulary, so a learner recognizes the
 
 | Suffix | Meaning | Examples |
 |--------|---------|----------|
-| `-ist` | person: profession, follower | `piano` → `pianist`; `turist`; `artist` |
+| `-ist` | person: profession, follower | `turist`; `artist`; `jornalist` |
 | `-or` | person or thing that acts; replaces the verb ending `-er` or follows a bare root | `autor`, `direktor`, `aktor`; `speler` → `spelor` (player), `trener` → `trenor` (coach, like Romanian *antrenor*), `manejer` → `manejor`, `work` → `workor` |
 | `-zion` | action or result (English *-tion*, *-sion*) | `nazion`, `stazion`, `informazion` |
 | `-iti` | quality, state (English *-ity*) | `universiti`, `kualiti`, `realiti` |
-| `-ism` | doctrine, system | `turism`, `sozialism` |
+| `-ism` | doctrine, system | `turism` |
 | `-logi` | field of study | `biologi`, `teknologi` |
 | `-al` | adjective: "relating to" | `nazional`, `normal`, `zentral` |
 | `-ik` | adjective: "of the kind" | `elektrik`, `publik`, `klasik` |
 | `-iv` | adjective: "tending to" | `aktiv`, `positiv` |
-| `-li` | adverb (optional variant) | `rapid` → `rapidli`, `feli` → `felili` |
+| `-li` | adverb (default; the variant is the bare adjective) | `rapid` → `rapidli`, `feli` → `felili` |
+| `-ado` | adjective: resulting state; also makes the passive ([`grammar.md`](grammar.md) §7) | `okupado` (busy), `maritado` (married), `skriber` → `skribado` (written) |
 | `-a` | female (optional) | `chiko` → `chika`, `on` → `ona` |
 | `-ed` | past tense (variant; the default past is `haf` + verb) | `work` → `worked`, `vider` → `videred` |
 
@@ -44,7 +45,11 @@ All affixes are taken from international vocabulary, so a learner recognizes the
 ## 3. Verb roots, conversion and compounds
 
 - **Verb root as noun**: dropping the verb ending `-er` gives the noun. `finer` (end) → `fin` (end). A bare-root verb is its own noun: `work`, `help`, `drink`.
-- **Compounds** are written as separate words, with the modifier first (as with adjectives): `skola bus` (school bus), `telefon numer` (phone number).
+- **Compounds** have the modifier first, as with adjectives. There are three cases:
+  - **Two words** by default: `skola bus` (school bus), `telefon numer` (phone number), `hand bagaz` (hand luggage).
+  - **One word** when both parts are nouns or verb roots of one syllable: `gast` + `dom` → `gastdom` (guesthouse), `bus` + `stop` → `busstop`, `slap` + `rom` → `slaprom` (bedroom). A double letter stays where the parts meet.
+  - **One word** when Uro takes the whole word from another language: `regenbog` (German *Regenbogen*, Dutch *regenboog*), `autostrada`, `pasword`.
+- An adjective + noun is not a compound and always stays two words: `prim nom` (first name), `fri temp` (free time), `half insel` (peninsula). The same goes for the phrases below.
 - **Transparent phrases** replace many irregular words of the natural languages. Each copies a pattern that all three families already use:
 
 | Uro | Literally | English | Same pattern in |
@@ -89,6 +94,8 @@ International words are taken from the shared European form and adapted with the
 | *ph* | `f` | telephone → `telefon`, photo → `foto` |
 | *th* | `t` | technology → `teknologi`, theme → `tema` |
 | *z* pronounced /z/ in the source | `z` | music → `muzik` |
+| *-age* pronounced /ʒ/, as in French | `-az` | baggage → `bagaz`, garage → `garaz` |
+| *-age* pronounced /dʒ/, as in English | `-age` | message → `mesage` |
 
 Rules for choosing the form:
 1. Prefer the form that is **shared by most of the Germanic, Romance and Slavic languages** (e.g. `bilet`: Polish *bilet*, Russian *bilet*, Romanian *bilet*, French *billet*, Danish *billet*, Swedish *biljett*).

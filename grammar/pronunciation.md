@@ -47,10 +47,10 @@ All other vowel combinations are pronounced as separate syllables: `ninio` = *ni
 | `z` | /ts/ as in German *Zentrum*, Italian *grazie* (or /z/) | `ziti`, `zentrum`, `zero`, `zebra`. Both pronunciations are fine |
 | `ch` | /tʃ/ as in *church* | `chiko`, `chika` |
 | `sh` | /ʃ/ as in *ship* | `sharp`, `mashina` (also for Slavic *sz/š*, German *sch*) |
-| `zh` | /ʒ/ as in *measure* | `etazh` (also for Slavic *ż/ž*) |
 
 - `c` appears **only** in the digraph `ch`. The sound /s/ is always `s` (`sol`, `sistem`), a Latin *c* before *e* or *i* is `z` (`ziti`, `dezember`, `zigarete`), and /k/ is always `k` (`kafe`, `elektrik`).
 - `q`, `x` and `y` are not used in Uro words. They appear only in unadapted proper names (`New York`).
+- There is no letter for /ʒ/ as in *measure*. Source words with that sound take `z`: `bagaz`, `zaba` (Slavic *żaba/žaba*).
 - `ng` is /ŋg/ or /ŋ/ (`jung`, `long`). Both are fine.
 
 ---
@@ -71,20 +71,26 @@ New words, especially international ones, are adapted with these rules (see also
 
 | Source spelling | Uro | Example |
 |-----------------|-----|---------|
-| `c`, `ck`, `ch`, `q` pronounced /k/ | `k` | electric → `elektrik`, club → `klub`, cocktail → `koktail` |
+| `c`, `ck`, `ch`, `q` pronounced /k/ | `k` | electric → `elektrik`, club → `klub`, cocktail → `koktail`. `chemia` and `psichologi` are exceptions: they keep `ch`, read as in *church* |
 | `c` before *e*, *i*, *y* (Latin *c*) | `z` | city → `ziti`, cigarette → `zigarete`, December → `dezember`, social → `sozial`. *sc* stays `s` (science → `sientia`), and *-tion* / *-sion* become `-zion` (nation → `nazion`) |
 | `x` | `ks` | six → `siks`, taxi → `taksi` |
-| `qu` | `ku` | quality → `kualiti` |
+| `qu` | `ku` | quality → `kualiti`, receipt (German *Quittung*, Dutch *kwitantie*) → `kuitanz`. `kwestia` (question) is the one exception |
 | `y` at the start of a word | `j` | yellow → `jelow` |
-| `j` pronounced /dʒ/ | `dj` | jazz → `djez` |
+| `j` pronounced /dʒ/ | `dj` | jazz → `djez`, jam → `djem` |
+| `g` pronounced /dʒ/ | `g`, read as /g/ | gin → `gin`, budget → `budget`, origin → `origin`, message → `mesage` |
+| `g`, `ż`, `ž` pronounced /ʒ/ | `z` | French *bagage* → `bagaz`, *garage* → `garaz`, *étage* → `etaz` |
 | `y` as a vowel | `i` | family → `famili`, city → `ziti`, system → `sistem` |
 | `ph` | `f` | telephone → `telefon` |
 | `ou` | `u` | tourist → `turist`, shoulder → `shulder`, source → `surza` |
 | `-le` at the end | `-el` | example → `eksampel`, uncle → `unkel`, apple → `apel` |
-| double letter | single, unless two word parts meet | process → `prozes`, ball → `bal`; but `real` + `-li` → `realli`, `okt` + `ten` → `oktten`. `zoo` stays, because its two vowels are two syllables (*zo-o*), and `pizza` keeps its worldwide spelling |
+| double letter | single, unless two word parts meet | process → `prozes`, ball → `bal`; but `real` + `-li` → `realli`, `okt` + `ten` → `oktten`, `bus` + `stop` → `busstop`. `zoo` stays, because its two vowels are two syllables (*zo-o*), and `pizza` keeps its worldwide spelling |
 
 ### Words from English
 
 Keep the English spelling when Uro can read every letter of it: `find`, `work`, `wait`, `water`. These are read with Uro's sounds, so `find` is /find/ and `wait` is /wait/.
 
 Respell by sound only when Uro can't read the spelling, as with a silent *e*, *y*, *oo*, *ee* or *ea*: fly → `flai`, wipe → `waip`, fine → `fain`, look → `luk`, freeze → `friz`, break → `brek`.
+
+### Capital letters
+
+A capital letter is only for the start of a sentence and for names of people, places, organizations and languages: `Anna`, `Berlin`, `Polska`, `Uro`. Days, months and nationalities have a small letter: `monden`, `mai`.

@@ -2,7 +2,7 @@
 
 Everything here uses the default forms. The full rules, and the variants that are also correct, are in [`grammar/grammar.md`](../grammar/grammar.md). Uro is still a work in progress: the grammar and core words can change until version 1.0.
 
-**Spelling and sound.** A word is read as it is written. `k` is /k/, `s` is /s/, `z` is /ts/ or /z/, `j` is /j/ as in *yes*, `ch` is /tʃ/, `sh` is /ʃ/, `zh` is /ʒ/. Stress the second-to-last syllable: `VI-der`, `ka-LEN-dar`.
+**Spelling and sound.** A word is read as it is written. `k` is /k/, `s` is /s/, `z` is /ts/ or /z/, `j` is /j/ as in *yes*, `ch` is /tʃ/, `sh` is /ʃ/. Stress the second-to-last syllable: `VI-der`, `ka-LEN-dar`.
 
 **Word order.** Subject, verb, object: `Je vider de dom.` Adjectives go before the noun and never change: `un novo dom`.
 
@@ -33,6 +33,10 @@ The reflexive is `se` for everyone: `On vider se.`
 
 A second verb follows directly: `Je voler go.` The helpers are `kan` (can), `mus` (must), `dever` (should), `voler` (want) and `treb` (need). Give an order with the plain verb: `Go!` *Let* is `las`: `Las nos go!`
 
+**Passive.** `ar` + the verb stem with `-ado`: `De porta ar fermado.` (The door is closed.) `per` says who did it.
+
+**There is.** `to haf`, for one and for more: `To haf un bank hir.`
+
 **Not.** Put `not` before the verb: `Je not vider.` Negative words replace it: `Je vider nulting.` *Neither … nor* is `not … not`.
 
 **Questions.**
@@ -56,6 +60,8 @@ Mi auto ar plus rapid niz tu auto.
 
 **Numbers.** `un du tri fir fif siks set okt nin ten`, then `unten` (11), `duti` (20), `triti` (30), `zent` (100), `mil` (1000). First is `prim`, second is `sekund`, and the rest add `-de`: `tride`.
 
-**Making new words.** `-or` a person who does it (`work`, `workor`), `-ist` a profession (`artist`), `-zion` an action (`nazion`), `-iti` a quality (`universiti`), `-ik`, `-al` and `-iv` adjectives (`elektrik`, `nazional`, `aktiv`), `re-` again, `non-` not.
+**Time.** `To ar tri ur.` (It is three o'clock.) `bi okt ur` (at eight), `op fif mai` (on 5 May).
+
+**Making new words.** `-or` a person who does it (`work`, `workor`), `-ist` a profession (`artist`), `-zion` an action (`nazion`), `-iti` a quality (`universiti`), `-ik`, `-al` and `-iv` adjectives (`elektrik`, `nazional`, `aktiv`), `-ado` a state (`maritado`), `re-` again, `non-` not. Compounds are two words (`skola bus`), or one if both parts are short (`gastdom`).
 
 **Next.** Read the [five texts](texts.md) and learn the [1000 common words](words.md).
