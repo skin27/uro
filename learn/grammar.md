@@ -18,7 +18,7 @@ Everything here uses the default forms. The full rules, and the variants that ar
 | Object | `me` | `ju` | `on` | `ona` | `to` | `nos` | `oni` |
 | Possessive | `mi` | `tu` | `su` | `su` | `su` | `nos` | `oni` |
 
-The reflexive is `se` for everyone: `On vider se.`
+A possessive can stand alone: `Dis libre ar mi.` (This book is mine.) The reflexive is `se` for everyone: `On vider se.`
 
 **Verbs.** A verb has one form for all persons: `je vider`, `oni vider`. Verbs end in `-er` (`vider`, `parler`) or are a short root (`go`, `work`, `help`).
 

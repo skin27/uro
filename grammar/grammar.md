@@ -80,10 +80,13 @@ Personal pronouns ([`personal_pronoun.md`](../pronoun/personal_pronoun.md)), obj
 - **Reflexive `se`** is used for all persons (Romance *se/si*, Slavic *się/se/sa*, German *sich*, Dutch *zich*, Scandinavian *sig*):
   - `On laver se.` ("He washes himself.")
   - `Oni vider se.` ("They see themselves / each other.")
-- **Possessives** always precede the noun (and any adjectives):
+- **Possessives** precede the noun (and any adjectives), or stand alone for *mine*, *yours* and so on (below):
   - `mi dom` ("my house")
   - `tu novo libre` / `ju novo libre` ("your new book")
   - `su auto` / `on auto` ("his car")
+- **Mine, yours, ours**: the same possessive without a noun, like Italian *è mio*, Polish *jest mój* and German *ist mein*. There is no article and no other form:
+  - `Dis libre ar mi.` ("This book is mine.")
+  - `Mi auto ar rot, ale tu ar blau.` ("My car is red, but yours is blue.")
 
 ---
 
@@ -456,7 +459,7 @@ Determiner     ::= "un" | "de" | Possessive | Demonstrative
 Demonstrative  ::= "dis" | "dat"
 Quantifier     ::= "al" | "som" | "mult" | "poko" | "nul" | "kada" | "alter" | "ambo" | "vari" | Number
 Possessive     ::= "mi" | "tu" | "ju" | "su" | "on" | "ona" | "to" | "we" | "nos" | "oni"
-Pronoun        ::= "je" | "me" | "ju" | "on" | "ona" | "to" | "it" | "we" | "nos" | "oni" | "se"
+Pronoun        ::= Possessive | "je" | "me" | "ju" | "on" | "ona" | "to" | "it" | "we" | "nos" | "oni" | "se"
 AdjP           ::= (Degree)? (Adj | Participle)
 Participle     ::= VerbStem "ado"
 Degree         ::= "plus" | "min" | "minst" | "multi" | "so" | "zu" | "genug" | "skoro" | "mem"

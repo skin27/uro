@@ -19,6 +19,7 @@ Goals: fill the gaps in the language specification, make the existing words foll
 - **Participle and passive**: `-ado` on a verb stem makes an adjective for the resulting state (`skribado`, `brekado`), and `ar` + `-ado` makes the passive, with `per` for who did it. The variant is `oni` + verb. Eight words had the ending already, without a rule.
 - **There is, there are**: `to haf`.
 - **Relative clause with a preposition**: preposition + `ki` for people and `kual` for things (`de man mit ki je work`).
+- **Mine, yours**: a possessive can stand alone (`Dis libre ar mi.`).
 - **Clock times and dates**: `tri ur triti` (3:30), `op fif mai`. A noun after a number is plural, so `pre tri ano` in the examples became `pre tri anos`.
 - **Compounds**: one word when both parts are nouns or verb roots of one syllable (`gastdom`, `slaprom`) or when the whole word is a loan (`regenbog`), otherwise two (`skola bus`). The rule used to say two words always.
 - `komo`, `genug` and `ever` are now on the list of reserved words.
@@ -36,7 +37,7 @@ Goals: fill the gaps in the language specification, make the existing words foll
 
 ### Vocabulary
 
-- 150 more English words lead to a Uro word that existed already, such as *purchase* (`kuper`), *journey* (`travel`) and *soil* (`tera`). Uro now covers 1444 of the 2000 words in the New General Service List.
+- 150 more English words lead to a Uro word that existed already, such as *purchase* (`kuper`), *journey* (`travel`) and *soil* (`tera`). Uro now covers 1445 of the 2000 words in the New General Service List.
 
 ---
 
