@@ -10,6 +10,31 @@ While Uro is below `1.0`, any minor version may still contain breaking changes.
 
 ---
 
+## Unreleased (0.8.0)
+
+Goal: grow the vocabulary to at least 3000 different forms, and cover everything that Toki Pona, Basic English and Globish can say (see [`plans/v0.8.md`](../plans/v0.8.md)). It went from 2467 to 3027.
+
+### Vocabulary
+
+- 200 more English words lead to a Uro word that existed already, such as *rescue* (`salver`), *jail* (`prizon`), *disaster* (`katastrof`) and *wealthy* (`rich`).
+- 571 new words, reviewed in [`plans/review_0.8.md`](../plans/review_0.8.md): 539 proposed forms kept, 32 changed. Uro now covers all words of Basic English, Globish and the *New General Service List* 1.2, and the main meaning of every Toki Pona word.
+  - The body, nature, materials, things, properties and the metric units, such as `skelet`, `klada` (log), `zigel` (brick), `guma` (rubber), `ostriza` (blade), `kilometer`, `mild` (gentle) and `lepki` (sticky).
+  - Actions, communication, society and conflict, such as `reager` (react), `zabaver` (entertain), `milost` (mercy), `burgmester` (mayor), `teritori`, `kugel` (bullet) and `vrak` (wreck).
+  - Actions and properties from the *New General Service List*, such as `meriter` (deserve), `overwin` (overcome), `valoros` (valuable), `visibel`, `fiabel` (reliable) and `rojal`.
+  - Ideas, society and things from the same list, such as `eksepzion` (exception), `tempo` (pace), `handwork` (craft), `mebel` (furniture), `kuvert` (envelope) and `turnir`.
+  - Everyday words that ten new texts needed, for the house, health, repairs, nature and stories, such as `balkon`, `katar` (a cold), `skruklav` (spanner), `ventil` (valve), `hagel` (hail), `faro` (lighthouse) and `rukav` (sleeve).
+- `operazion` now also means *surgery*.
+
+### Word formation
+
+- New prefix `stif-` for step-relatives: `stifson` (stepson), `stifmama` (stepmother).
+
+### Texts
+
+- Ten new sample texts in `texts/`, two of each kind: news reports (`storm_in_the_old_town.md`, `night_train.md`), letters (`my_new_flat.md`, `letter_from_the_mountains.md`), instructions (`washing_machine.md`, `flat_tyre.md`), dialogues (`at_the_doctor.md`, `at_the_town_hall.md`) and stories (`the_lighthouse_keeper.md`, `the_bakers_apprentice.md`). They use all 140 words that they brought in.
+
+---
+
 ## 0.7.0 (2026-12-29)
 
 Goals: fill the gaps in the language specification, make the existing words follow it, and add the missing words of the 2000 most common English words (see [`plans/v0.7.md`](../plans/v0.7.md)). The vocabulary went from 1996 to 2467 different forms.

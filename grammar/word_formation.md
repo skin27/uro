@@ -39,6 +39,7 @@ All affixes are taken from international vocabulary, so a learner recognizes the
 | `anti-` | against | `anti-sistem` |
 | `pre-` / `post-` | before / after | `pre-historik`, `post-work` |
 | `inter-` | between | `internazional` |
+| `stif-` | step- (family) | `stifson` (stepson), `stifmama` (stepmother) |
 
 `pre-`, `post-`, `inter-` and `eks-` are also prepositions (see [`grammar.md`](grammar.md) §10). A Uro speaker who knows one use knows the other.
 
