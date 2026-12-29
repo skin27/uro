@@ -10,7 +10,7 @@ While Uro is below `1.0`, any minor version may still contain breaking changes.
 
 ---
 
-## Unreleased (0.8.0)
+## 0.8.0 (2026-12-30)
 
 Goal: grow the vocabulary to at least 3000 different forms, and cover everything that Toki Pona, Basic English and Globish can say (see [`plans/v0.8.md`](../plans/v0.8.md)). It went from 2467 to 3027.
 
