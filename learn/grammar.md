@@ -56,7 +56,7 @@ Mi auto ar plus rapid niz tu auto.
 
 **Small words.**
 - Prepositions: `in`, `fon` (of), `od` (from), `a` (to), `op` (on), `mit` (with), `bez` (without), `pro` (for), `pre` (before), `post` (after), `inter` (between), `under`, `over`, `til` (until), `bi` (at, near), `za` (behind).
-- Joining words: `i` (and), `o` (or), `ale` (but), `if`, `dat` (that), `ke` (which, who), `jak` (as, like), `kando` (when), `pro ke` (because).
+- Joining words: `i` (and), `o` (or), `ale` (but), `if`, `dat` (that), `ke` (which, who), `jak` (as, like), `kando` (when), `til` (until), `pro ke` (because), `so … dat` (so … that).
 
 **Numbers.** `un du tri fir fif siks set okt nin ten`, then `unten` (11), `duti` (20), `triti` (30), `zent` (100), `mil` (1000). First is `prim`, second is `sekund`, and the rest add `-de`: `tride`.
 

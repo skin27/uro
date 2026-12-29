@@ -354,6 +354,8 @@ Prepositions are **invariant** and always precede their noun phrase ([`prepositi
 | `durant ke` | while | `Je lezer durant ke ju work.` |
 | `min ke` | unless | `We go, min ke ju ar malad.` (French *à moins que*, Spanish *a menos que*) |
 | `od kando` | since (time) | `Od kando je ar hir, …` |
+| `til` | until, till | `Wait til je kom.` |
+| `so … dat` | so … that | `To ar so kold dat we rester in de dom.` |
 | `if` | whether | `Je not kener if on kom.` |
 | `o … o` | either … or | `o kafe o te` |
 | `not … not` | neither … nor | `not kafe not te` |
@@ -361,6 +363,7 @@ Prepositions are **invariant** and always precede their noun phrase ([`prepositi
 | `pro dis` | therefore, thus | `To ar kold, pro dis we rester in de dom.` |
 
 - Like `pro ke`, the compound conjunctions are built from a preposition or adverb + a conjunction, as in French *pendant que* (`durant ke`), Italian *da quando*, Polish *od kiedy* (`od kando`) and Danish *selv om* (`mem if`).
+- `til` is both a preposition (`til morgen`) and a conjunction, like German *bis* and English *until*. The clause after it takes the present for something still to come (`Wait til je kom.`) and the past in a story (`On haf wait til ona haf kom.`).
 - *However* at the start of a sentence is `ale` (but).
 
 ### Subordinate clauses: `dat`, `ke`, `niz`
@@ -372,6 +375,7 @@ Three short words introduce subordinate clauses:
   - `de dom in kual je viver` ("the house I live in")
   - `de chika fon ki je kener de papa` ("the girl whose father I know")
 - **Comparison**: `niz`, like Polish *niż* and Czech *než*: `On ar plus grand niz je.` ("He is taller than me.")
+- **Result**: `so` + adjective or adverb + `dat`, like German *so … dass*, Dutch *zo … dat* and Czech *tak … že*: `On parler so rapidli dat je not komprender on.` ("He speaks so fast that I don't understand him.")
 
 Indirect questions use the question word directly: `Je not kener wo on ar.` ("I don't know where he is.")
 
@@ -485,6 +489,6 @@ Adv            ::= Adj | Adj "li" | TimeAdv | PlaceAdv | DirAdv
 DirAdv         ::= "op" | "ab" | "weg" | "retur" | "avant"
 
 Conj           ::= "i" | "o" | "ale" | "pro dis"
-SubConj        ::= "if" | "pro ke" | "kando" | "mem if" | "durant ke" | "min ke" | "od kando"
+SubConj        ::= "if" | "pro ke" | "kando" | "mem if" | "durant ke" | "min ke" | "od kando" | "til"
 QWord          ::= "ki" | "ke" | "wo" | "kando" | "komo" | "kuanto" | "kual" | "pro ke"
 ```

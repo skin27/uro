@@ -25,6 +25,11 @@ Goal: grow the vocabulary to at least 3000 different forms, and cover everything
   - Everyday words that ten new texts needed, for the house, health, repairs, nature and stories, such as `balkon`, `katar` (a cold), `skruklav` (spanner), `ventil` (valve), `hagel` (hail), `faro` (lighthouse) and `rukav` (sleeve).
 - `operazion` now also means *surgery*.
 
+### Grammar
+
+- **Until**: `til` also joins two clauses (`Wait til je kom.`).
+- **So … that**: `so` + adjective or adverb + `dat` (`To ar so kold dat we rester in de dom.`).
+
 ### Word formation
 
 - New prefix `stif-` for step-relatives: `stifson` (stepson), `stifmama` (stepmother).
